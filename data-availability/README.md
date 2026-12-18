@@ -32,7 +32,7 @@ This edition suppresses guest names, source titles, direct quotations, original 
 
 This edition regenerates the same numerical findings from pseudonymized reviewed decisions. The raw source documents are withheld. Qualitative goal, route and actor labels remain as pseudonymized coding summaries; contextual identification can still be possible in a corpus of publicly accessible interviews, so this is a shareable draft and not a claim of irreversible anonymization.
 
-**Anonymous review edition.** Author names, affiliations, named repository links and citation metadata identifying the authors are withheld for blind review. The author and citation information will be provided in the publication edition after review. This draft has not been uploaded.
+**Anonymous review edition.** Author names, affiliations, named repository links and citation metadata identifying the authors are withheld for blind review. The author and citation information will be provided in the publication edition after review. This shareable data edition is published; an identity-neutral copy can be used for anonymous review.
 
 
 ## Semantic embeddings and auditability
