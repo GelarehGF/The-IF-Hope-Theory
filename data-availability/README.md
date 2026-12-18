@@ -74,3 +74,18 @@ The current manuscript analyzes 199 unique pathway arrangements across 83 interv
 The input decisions are provided in `coding/manuscript_pathway_decisions.csv`, `coding/manuscript_emotion_mentions.csv` and `coding/manuscript_emotion_directions.csv`. The same `python3 reproduce_hope_data.py --output rebuilt` command regenerates all 14 additional manuscript tables. Role arrangements are calculated from goal and pathway-choice codes. Outcome and burden codes are checked against the full-corpus register. The 20,000-resample interview-cluster sensitivity uses the original seed and recorded quantile convention. Both data editions reproduce all five tables and the original numerical results. Existing core outputs have not changed.
 
 The manuscript data use controlled categorical fields and existing IDs/locators, with the established aliases applied to legacy locators containing names. Guest names, raw transcripts, direct quotations, source titles and private mappings are excluded from these new files. One legacy RQ2 reference has no match in the base evidence register and is retained with its explicit audit status. The other 833 distinct identifiers/locators are present in base tables. The analysis remains provisional pending independent human validation.
+
+### Manuscript decision-code legend
+
+| Field | Code meanings |
+|---|---|
+| purpose_code | M maintain or restore; X open a new possibility; B both purposes |
+| goal_code | V provider/advocate; S focal actor's own goal; B affected party's goal as relayed; J joint framing; U unresolved |
+| choice_code | V provider choice; S focal actor's own choice; B affected-party choice as relayed; J shared route choice/design; L leader known but choice unresolved; H hypothetical/advised route; U unresolved |
+| action_code | F first-person reported action; C action reported by a member of the acting group; R action reported by another speaker; P proposed or expected participation; N action unspecified; U actor/action unresolved |
+| outcome_code | O offered/expected benefit; A access or participation; R specific reported consequence; M shortfall/trade-off; N unspecified |
+| relief_code | DELIVERED specific burden relief in reported practice; OPERATING route changes a condition without individual relief established; SAFEGUARD implemented safeguard with realized risk change untraced; OFFERED relief proposed; NO_TRANSFER specific relief unestablished |
+| voice | self_report or relayed |
+| direction | target_to_emotion or emotion_to_target, with explicit attribution |
+
+A blank status or empty evidence-ID list retains the recorded absence of that specific evidence. Exact locators and evidence references are not substituted for missing claims.
