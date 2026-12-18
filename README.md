@@ -1,18 +1,35 @@
-# Innovation Fuel Hope Theory: interactive research appendix
+# Hope Theory in entrepreneurial narratives
 
-This site presents the existing provisional descriptive coding for **138 registered episode units** using Snyder’s Hope Theory constructs: Goals, Pathways, and Agency. Validation and reliability assessment remain pending. The status categories remain separate: Evidenced, Partial, Proposed, Not evidenced, and Insufficient data.
+Provisional research data and reproduction materials for the Hope study. The current corpus contains 149 reviewed transcript versions, representing 130 distinct human interviews or panels following repeat-recording reconciliation, plus one reviewed non-interview source. The coded register contains 650 deduplicated goal accounts and 586 reporting pathway arrangements. Thirteen related case studies contribute 29 crosswalked decision accounts.
 
-The prepared explorer’s design, coding, episode data, evidence IDs, paragraph IDs, and quotations are retained. For privacy, local transcript source paths in the new episode records were reduced to the `Source files/` label; no transcripts are included. No new analysis or transcript verification was performed.
+## Interactive RQ evidence explorer
 
-The explorer keeps zero-Evidenced episodes in the register. Network co-presence does not establish a shared goal, psychological state, or causal process.
+[Open the current evidence explorer](https://gelarehgf.github.io/The-IF-Hope-Theory/). This single dashboard switches between RQ1 goal-linked Hope components, RQ2 actor roles and influence, and RQ3 burden allocation and outcomes. Select an interview and a coded record to inspect the evidence IDs and the reported-link statuses. The dashboard uses only the pseudonymized coded data. The website address belongs to the named publication repository and is for the final publication edition.
 
-## Files
+## Current data availability
 
-- `index.html` contains the self-contained interactive appendix.
-- `.nojekyll` supports GitHub Pages hosting.
+The [data-availability folder](data-availability/) contains pseudonymized qualitative coding, source-unit and evidence crosswalks, CSV and Excel tables, and the standalone Python reproduction program. It also contains 2,118 semantic embeddings of pseudonymized coded-summary records. Original transcript files, direct excerpts, identity keys, source titles, and full-transcript embeddings are retained locally.
 
-## GitHub Pages
+- [Data availability README](data-availability/README.md)
+- [Core evidence table](data-availability/tables/hope_construct_evidence.csv)
+- [Case decision crosswalk](data-availability/tables/Hope_Case_Study_Crosswalk.csv)
+- [Coding codebook](data-availability/tables/Hope_Coding_Codebook.csv)
+- [Verified reproduction checks](data-availability/Reproduction_Checks.json)
+- [Single Python program](data-availability/reproduce_hope_data.py)
 
-The site is published from the root of the `main` branch using GitHub Pages. Search by episode ID, title, or guest; select an episode and construct to inspect cited evidence.
+From the repository checkout:
 
-[Open the interactive appendix](https://gelarehgf.github.io/The-IF-Hope-Theory/)
+```sh
+cd data-availability
+python3 reproduce_hope_data.py --output rebuilt
+```
+
+The repository provides inspectable plain-text CSV and JSON. The default execution requires only standard Python and recreates both Excel workbooks. The optional model build uses the pinned local sentence-transformer and dependency versions documented in the data README. Counts reproduce from saved qualitative decisions; embeddings support supplementary semantic comparisons.
+
+## Historical RQ1 dashboard
+
+The original RQ1 Evidence Explorer remains preserved in the repository history as an earlier snapshot based on the 138 episode records and source workbook registered on December 8, 2026. Its episode-level construct status and co-presence links describe that older register. It does not incorporate the expanded source roster, deduplicated goal-specific links, actor-role review, burden allocation, or later emotion analysis. Use the current data availability tables for current whole-corpus findings. The historical dashboard is separate from the anonymized data edition.
+
+## Review status
+
+The data are provisional. Author and citation metadata will be provided with the final publication edition. For anonymous review, use an identity-neutral copy of the data-availability folder without the named repository history or historical dashboard.

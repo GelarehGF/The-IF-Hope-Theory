@@ -1,0 +1,131 @@
+﻿interview_unit,source_versions,combination,emotion_to_decision_or_action,pathway_or_barrier_to_emotion,choice,action,stall,pathway,barrier
+SRC006,"[""SRC006""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC007,"[""SRC007""]",Neither direction documented,False,False,False,False,False,False,False
+SRC008,"[""SRC008"", ""SRC041""]",Neither direction documented,False,False,False,False,False,False,False
+SRC009,"[""SRC009"", ""SRC038""]",Neither direction documented,False,False,False,False,False,False,False
+SRC010,"[""SRC010"", ""SRC011"", ""SRC146""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC012,"[""SRC012"", ""SRC145""]",Both directions,True,True,False,True,False,False,True
+SRC013,"[""SRC013""]",Neither direction documented,False,False,False,False,False,False,False
+SRC014,"[""SRC014""]",Both directions,True,True,False,True,False,True,False
+SRC015,"[""SRC015""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC016,"[""SRC016""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC017,"[""SRC017""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC018,"[""SRC018""]",Both directions,True,True,False,True,False,True,True
+SRC019,"[""SRC019""]",Neither direction documented,False,False,False,False,False,False,False
+SRC020,"[""SRC020""]",Both directions,True,True,True,True,False,True,False
+SRC021,"[""SRC021""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC022,"[""SRC022""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC023,"[""SRC023""]",Both directions,True,True,False,True,False,False,True
+SRC024,"[""SRC024""]",Neither direction documented,False,False,False,False,False,False,False
+SRC025,"[""SRC025""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC026,"[""SRC026"", ""SRC151""]",Both directions,True,True,True,True,True,True,True
+SRC027,"[""SRC027""]",Emotion to action only,True,False,True,True,False,False,False
+SRC028,"[""SRC028""]",Both directions,True,True,False,True,False,True,True
+SRC029,"[""SRC029""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC030,"[""SRC030""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC031,"[""SRC031""]",Emotion to action only,True,False,True,False,False,False,False
+SRC032,"[""SRC032""]",Neither direction documented,False,False,False,False,False,False,False
+SRC033,"[""SRC033""]",Both directions,True,True,False,True,False,False,True
+SRC034,"[""SRC034""]",Emotion to action only,True,False,False,True,False,False,False
+SRC035,"[""SRC035""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC036,"[""SRC036""]",Both directions,True,True,False,True,False,True,True
+SRC037,"[""SRC037""]",Both directions,True,True,False,True,False,False,True
+SRC040,"[""SRC040"", ""SRC059""]",Both directions,True,True,True,False,False,True,True
+SRC042,"[""SRC042"", ""SRC150""]",Both directions,True,True,False,False,True,False,True
+SRC043,"[""SRC043"", ""SRC133"", ""SRC134"", ""SRC148""]",Both directions,True,True,False,True,False,True,False
+SRC045,"[""SRC045""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC046,"[""SRC046"", ""SRC140""]",Both directions,True,True,True,False,False,True,True
+SRC047,"[""SRC047""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC048,"[""SRC048"", ""SRC131""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC049,"[""SRC049"", ""SRC067""]",Both directions,True,True,False,True,True,True,False
+SRC050,"[""SRC050"", ""SRC063""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC051,"[""SRC051""]",Both directions,True,True,False,True,False,True,False
+SRC052,"[""SRC052""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC053,"[""SRC053""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC054,"[""SRC054""]",Both directions,True,True,False,True,False,True,False
+SRC055,"[""SRC055""]",Emotion to action only,True,False,False,True,False,False,False
+SRC056,"[""SRC056""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC057,"[""SRC057""]",Neither direction documented,False,False,False,False,False,False,False
+SRC058,"[""SRC058""]",Both directions,True,True,False,True,False,True,False
+SRC060,"[""SRC060""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC061,"[""SRC061""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC062,"[""SRC062""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC064,"[""SRC064""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC065,"[""SRC065""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC066,"[""SRC066""]",Both directions,True,True,False,True,False,False,True
+SRC068,"[""SRC068""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC069,"[""SRC069""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC070,"[""SRC070""]",Neither direction documented,False,False,False,False,False,False,False
+SRC071,"[""SRC071""]",Both directions,True,True,False,True,False,True,True
+SRC072,"[""SRC072""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC073,"[""SRC073""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC074,"[""SRC074""]",Both directions,True,True,False,False,True,True,False
+SRC075,"[""SRC075""]",Both directions,True,True,False,True,True,True,False
+SRC076,"[""SRC076""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC077,"[""SRC077""]",Both directions,True,True,True,False,False,True,True
+SRC078,"[""SRC078""]",Neither direction documented,False,False,False,False,False,False,False
+SRC079,"[""SRC079""]",Both directions,True,True,False,True,False,True,True
+SRC080,"[""SRC080""]",Both directions,True,True,False,True,False,True,False
+SRC081,"[""SRC081""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC082,"[""SRC082""]",Both directions,True,True,False,True,False,True,True
+SRC083,"[""SRC083""]",Both directions,True,True,False,True,True,True,True
+SRC084,"[""SRC084""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC085,"[""SRC085""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC086,"[""SRC086""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC088,"[""SRC088""]",Both directions,True,True,False,True,True,False,True
+SRC089,"[""SRC089""]",Both directions,True,True,False,True,False,True,False
+SRC090,"[""SRC090""]",Neither direction documented,False,False,False,False,False,False,False
+SRC091,"[""SRC091""]",Neither direction documented,False,False,False,False,False,False,False
+SRC092,"[""SRC092""]",Neither direction documented,False,False,False,False,False,False,False
+SRC093,"[""SRC093""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC094,"[""SRC094""]",Neither direction documented,False,False,False,False,False,False,False
+SRC095,"[""SRC095""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC096,"[""SRC096""]",Both directions,True,True,False,True,False,False,True
+SRC097,"[""SRC097""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC098,"[""SRC098""]",Neither direction documented,False,False,False,False,False,False,False
+SRC099,"[""SRC099""]",Neither direction documented,False,False,False,False,False,False,False
+SRC100,"[""SRC100""]",Neither direction documented,False,False,False,False,False,False,False
+SRC101,"[""SRC101""]",Neither direction documented,False,False,False,False,False,False,False
+SRC102,"[""SRC102""]",Both directions,True,True,False,True,False,True,False
+SRC103,"[""SRC103""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC104,"[""SRC104""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC105,"[""SRC105""]",Both directions,True,True,False,True,False,False,True
+SRC106,"[""SRC106""]",Neither direction documented,False,False,False,False,False,False,False
+SRC107,"[""SRC107""]",Neither direction documented,False,False,False,False,False,False,False
+SRC108,"[""SRC108""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC109,"[""SRC109""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC110,"[""SRC110""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC111,"[""SRC111""]",Both directions,True,True,False,True,True,True,True
+SRC112,"[""SRC112""]",Both directions,True,True,True,False,False,True,False
+SRC113,"[""SRC113""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC114,"[""SRC114""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC115,"[""SRC115""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC116,"[""SRC116""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC117,"[""SRC117""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC118,"[""SRC118""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC119,"[""SRC119""]",Pathway or barrier to emotion only,False,True,False,False,False,False,True
+SRC120,"[""SRC120""]",Both directions,True,True,False,True,False,True,True
+SRC121,"[""SRC121""]",Pathway or barrier to emotion only,False,True,False,False,False,True,True
+SRC122,"[""SRC122""]",Both directions,True,True,False,True,False,True,False
+SRC123,"[""SRC123"", ""SRC124""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC125,"[""SRC125"", ""SRC132""]",Both directions,True,True,True,False,False,True,True
+SRC126,"[""SRC126""]",Both directions,True,True,False,True,False,True,False
+SRC127,"[""SRC127""]",Both directions,True,True,True,True,False,True,False
+SRC128,"[""SRC128""]",Neither direction documented,False,False,False,False,False,False,False
+SRC129,"[""SRC129""]",Neither direction documented,False,False,False,False,False,False,False
+SRC130,"[""SRC130""]",Both directions,True,True,False,True,False,True,False
+SRC135,"[""SRC135""]",Neither direction documented,False,False,False,False,False,False,False
+SRC136,"[""SRC136""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC137,"[""SRC137""]",Both directions,True,True,False,True,False,True,True
+SRC138,"[""SRC138""]",Both directions,True,True,True,True,True,True,False
+SRC139,"[""SRC139"", ""SRC144""]",Both directions,True,True,False,True,False,True,True
+SRC141,"[""SRC141""]",Both directions,True,True,False,True,False,True,False
+SRC142,"[""SRC142""]",Neither direction documented,False,False,False,False,False,False,False
+SRC143,"[""SRC143""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC147,"[""SRC147""]",Both directions,True,True,False,True,False,True,False
+SRC149,"[""SRC149""]",Pathway or barrier to emotion only,False,True,False,False,False,True,False
+SRC152,"[""SRC152""]",Both directions,True,True,True,False,False,True,True
+SRC153,"[""SRC153""]",Both directions,True,True,True,False,False,True,True
+SRC154,"[""SRC154""]",Both directions,True,True,False,True,False,True,True
+SRC155,"[""SRC155""]",Emotion to action only,True,False,False,True,False,False,False
+SRC156,"[""SRC156""]",Both directions,True,True,False,True,False,False,True

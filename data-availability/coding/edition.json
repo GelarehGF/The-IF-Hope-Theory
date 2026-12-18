@@ -1,0 +1,17 @@
+{
+  "edition": "shareable_draft",
+  "supplement_table_labels": {
+    "routes154_file": "hope_supplement_154_routes.csv",
+    "routes154_sheet": "Supplement 154 routes",
+    "summary154_file": "hope_supplement_154_summary.csv",
+    "summary154_sheet": "Supplement 154 summary",
+    "roles154_file": "hope_supplement_154_actor_roles.csv",
+    "roles154_sheet": "Supplement 154 actor roles",
+    "routes155_file": "hope_supplement_155_156_routes.csv",
+    "routes155_sheet": "Supplement 155 156 routes",
+    "roles155_file": "hope_supplement_155_156_actor_roles.csv",
+    "roles155_sheet": "Supplement 155 156 actor roles",
+    "notes155_file": "hope_supplement_155_156_review_notes.csv",
+    "notes155_sheet": "Supplement 155 156 review notes"
+  }
+}

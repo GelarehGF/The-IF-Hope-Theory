@@ -1,0 +1,64 @@
+﻿field,code,meaning
+deduplicated_configuration,P,Pathway linked to this goal only
+deduplicated_configuration,A,Agency linked to this goal only
+deduplicated_configuration,B,Both pathway and agency linked to the same goal
+deduplicated_configuration,G,Neither link coded for this goal
+barrier_link_code,E,Consequential adversity linked to the goal and route
+barrier_link_code,C,Boundary constraint
+barrier_link_code,O,Routine constraint without linked consequential hardship
+barrier_link_code,P,Proposed or incompletely evidenced chain
+barrier_link_code,U,Unresolved barrier link
+judgement_code,D,Beneficiary input redirected others’ work
+judgement_code,J,Beneficiary influence and others’ work documented; redirection unresolved
+judgement_code,X,Partial trace
+judgement_code,N,Pairing unestablished in reviewed passages
+response_code,TERM,Beneficiary-specified revision to a standing condition implemented
+response_code,COMMITMENT,Beneficiary asked for the specific commitment subsequently undertaken
+response_code,ALTERNATIVE,Provider designed an alternative after a beneficiary request or objection
+response_code,SERVICE,"Provider offered a route after a stated need, with no prior route displaced in the account"
+response_code,OFFER,"Provider initiated an offer after a disclosure, with no request stated"
+response_code,DESIGN,Beneficiary requirement incorporated into a new design
+response_code,JOINT,"Enacted joint reallocation, initiating request untraced"
+response_code,ACCESS,"Access, acceptance or uptake, with no trace of changed terms"
+response_code,REDESIGN,"Provider-led or self-directed route, with no specific beneficiary input directing a provider response"
+response_code,FEEDBACK,"Feedback informed iteration, with no beneficiary-specified change traced"
+response_code,NEGOTIATION,"Negotiation or proposed terms, with no specific implemented change traced"
+response_code,UNTRACED,"Participation or consultation, with no distinct enacted response attributable"
+response_code,SELF,Affected actor or organization shaped its own route; no distinct provider response traced
+response_code,PROPOSAL,Proposed route; implementation remains open
+response_code,PROVIDER_OPTION,Provider presents an option
+response_code,JOINT_BUILD,Jointly developed route; coded as such in the reviewed record
+burden_side_recorded,Both sides,"Work, risk or cost recorded on both actor sides"
+burden_side_recorded,Provider or partner only,Provider/partner burden recorded; affected party burden not established in reviewed evidence
+burden_side_recorded,Beneficiary only,Affected-party burden recorded; provider/partner burden not established
+burden_side_recorded,Unestablished,Allocation unestablished
+relief_code,DELIVERED,"Specific work, fee or time requirement taken on or removed in reported practice"
+relief_code,OPERATING,"Operative route changes a cost, task or time condition. Individual relief is untraced."
+relief_code,SAFEGUARD,Implemented safeguard limits an exposure. Change in realized risk is untraced.
+relief_code,OFFERED,"Relief offered, expected or illustrated. Delivery of the relief is untraced."
+relief_code,NO_TRANSFER,Specific beneficiary relief unestablished
+prior_rq3_outcome_code,O,Offer or expected benefit
+prior_rq3_outcome_code,A,Access or participation
+prior_rq3_outcome_code,R,Specific consequence reported for beneficiary
+prior_rq3_outcome_code,M,Shortfall or trade-off
+prior_rq3_outcome_code,N,Outcome unspecified
+prior_rq3_outcome_code,X,Historical other code retained; consult local reviewed input
+prior_rq3_outcome_code,,No matched outcome code
+voice,self_report,Reported by the experiencer
+voice,relayed,Narrated by another actor
+voice,unclear,Voice attribution unresolved
+direction,emotion_to_target,Emotion narrated as influencing a target
+direction,target_to_emotion,Target narrated as influencing emotion
+direction,mutual,Mutual reported relationship
+direction,none,No relationship recorded
+direction,unclear,Direction unresolved
+support,explicit_attribution,Narrator explicitly links the elements
+support,sequence_only,Narrated temporal order only
+support,co_occurrence,Co-occurrence without attributed directional link
+support,unclear,Relationship warrant unclear
+case_outcome_status,Already coded,Same outcome already in the corpus
+case_outcome_status,Existing transcript detail,Additional specific detail within a known transcript
+case_outcome_status,Additional named-source evidence,Later named source attributed in the case document
+case_outcome_status,Case-only detail,Case account without independently examined named source
+case_outcome_status,Already coded outside public cohort,Recorded outside the included public cohort
+case_outcome_status,Beneficiary result open,Specific beneficiary result remains open

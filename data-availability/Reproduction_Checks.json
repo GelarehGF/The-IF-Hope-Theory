@@ -1,0 +1,23 @@
+{
+  "local_byte_identical_outputs": 44,
+  "shareable_byte_identical_outputs": 40,
+  "identical_core_and_semantic_tables_across_editions": 8,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "vector_dimensions": 384,
+  "private_transcript_versions_indexed": 149,
+  "private_paragraph_rows": 22238,
+  "private_nonempty_paragraph_vectors": 22236,
+  "shareable_coded_semantic_input_rows": 2118,
+  "shareable_human_interview_units": 130,
+  "agency_link_status_counts": {
+    "Evidenced": 78,
+    "Partial": 2
+  },
+  "same_semantic_embedding_input_and_frozen_vectors": true,
+  "same_single_python_entrypoint": true,
+  "source_to_code_scope": "Embedding index added after original qualitative adjudication; coding counts are unchanged.",
+  "private_raw_text_or_paragraph_vectors_in_shareable_edition": false,
+  "known_registered_full_guest_names_scan": "Passed",
+  "publication_status": "Local draft; no upload"
+}

@@ -1,0 +1,35 @@
+﻿domain,measure,count
+Coverage,Complete transcript paragraphs,98
+RQ1,Goal accounts,11
+RQ1,Goal accounts with pathway and agency ties,2
+RQ1,Goal accounts with pathway only,9
+RQ1,Pathway records,17
+RQ2,Actor-role entries,102
+Emotion,Emotion mentions,11
+Emotion,Emotion links,13
+RQ2 response,ACCESS,1
+RQ2 response,ALTERNATIVE,1
+RQ2 response,JOINT,1
+RQ2 response,JOINT_BUILD,1
+RQ2 response,PROPOSAL,1
+RQ2 response,REDESIGN,7
+RQ2 response,SELF,3
+RQ2 response,UNTRACED,2
+RQ3 burden,Beneficiary only,3
+RQ3 burden,Both sides,9
+RQ3 burden,Provider or partner only,4
+RQ3 burden,Unestablished,1
+RQ3 stage,begun,3
+RQ3 stage,performed,12
+RQ3 stage,reported ongoing,1
+RQ3 stage,routine reported,1
+RQ3 relief,conditional relief,1
+RQ3 relief,delivered implementation support,1
+RQ3 relief,delivered resource support,1
+RQ3 relief,intended benefit,3
+RQ3 relief,no demonstrated relief,10
+RQ3 relief,proposed relief,1
+Emotion voice,relayed,2
+Emotion voice,self_report,9
+Emotion direction,emotion_to_target,3
+Emotion direction,target_to_emotion,10

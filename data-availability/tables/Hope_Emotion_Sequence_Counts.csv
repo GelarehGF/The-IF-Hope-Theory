@@ -1,0 +1,13 @@
+﻿analysis,category,count,denominator
+Same-route sequence,Clear,11,49
+Same-route sequence,Different route,10,49
+Same-route sequence,Distinct links,6,49
+Same-route sequence,Unclear,22,49
+Provider response,Delivery changed,3,49
+Provider response,New or parallel route,6,49
+Provider response,No linked response,18,49
+Provider response,Support only,5,49
+Provider response,Unresolved,17,49
+Action effect,Advanced,4,11
+Action effect,Changed,6,11
+Action effect,Stopped,1,11

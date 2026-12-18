@@ -1,0 +1,91 @@
+﻿analysis,category,count,denominator
+Coverage,Audited transcript versions,149,
+Coverage,Distinct source units after confirmed repeat consolidation,131,
+Coverage,Fully reviewed source units,131,131
+Coverage,Fully reviewed human interview or panel units,130,
+Coverage,Reviewed non-interview units,1,
+Coverage,Originally coded goal accounts,707,
+Coverage,Goal accounts after confirmed repeat consolidation,650,
+Coverage,Reviewed RQ1 pathway records,810,
+Coverage,Supplemental pathway ties,77,
+Coverage,Reporting pathways after confirmed repeat consolidation,586,
+Coverage,Recoded emotion mentions across transcript versions,567,
+Coverage,Emotion links across transcript versions,776,
+Source disposition,out_of_scope,7,156
+Source disposition,reviewed,140,156
+Source disposition,reviewed_no_eligible_emotion,9,156
+RQ1 goal configuration,A,5,650
+RQ1 goal configuration,B,75,650
+RQ1 goal configuration,G,21,650
+RQ1 goal configuration,P,549,650
+RQ2 beneficiary influence,ACCESS,31,586
+RQ2 beneficiary influence,ALTERNATIVE,3,586
+RQ2 beneficiary influence,COMMITMENT,2,586
+RQ2 beneficiary influence,DESIGN,2,586
+RQ2 beneficiary influence,DIRECTION,1,586
+RQ2 beneficiary influence,DISCLOSURE,1,586
+RQ2 beneficiary influence,FACILITATED,2,586
+RQ2 beneficiary influence,FEEDBACK,10,586
+RQ2 beneficiary influence,JOINT,3,586
+RQ2 beneficiary influence,JOINT_BUILD,2,586
+RQ2 beneficiary influence,NEGOTIATION,2,586
+RQ2 beneficiary influence,OFFER,1,586
+RQ2 beneficiary influence,OPTION,1,586
+RQ2 beneficiary influence,PROPOSAL,73,586
+RQ2 beneficiary influence,PROVIDER_OPTION,1,586
+RQ2 beneficiary influence,REDESIGN,136,586
+RQ2 beneficiary influence,SELF,123,586
+RQ2 beneficiary influence,SERVICE,7,586
+RQ2 beneficiary influence,TERM,1,586
+RQ2 beneficiary influence,UNTRACED,184,586
+RQ3 burden allocation,Beneficiary only,150,586
+RQ3 burden allocation,Both sides,235,586
+RQ3 burden allocation,Provider or partner only,191,586
+RQ3 burden allocation,Unestablished,10,586
+RQ3 relief,DELIVERED,42,586
+RQ3 relief,NO_TRANSFER,460,586
+RQ3 relief,OFFERED,40,586
+RQ3 relief,OPERATING,36,586
+RQ3 relief,SAFEGUARD,8,586
+RQ3 reported outcome (earlier exact-match cohort),A,40,185
+RQ3 reported outcome (earlier exact-match cohort),M,11,185
+RQ3 reported outcome (earlier exact-match cohort),N,2,185
+RQ3 reported outcome (earlier exact-match cohort),O,96,185
+RQ3 reported outcome (earlier exact-match cohort),R,36,185
+RQ3 reported outcome (current pathway register),A,50,586
+RQ3 reported outcome (current pathway register),M,14,586
+RQ3 reported outcome (current pathway register),N,2,586
+RQ3 reported outcome (current pathway register),O,120,586
+RQ3 reported outcome (current pathway register),R,45,586
+RQ3 reported outcome (current pathway register),Unrecorded,352,586
+RQ3 reported outcome (current pathway register),X,3,586
+RQ2 role and response judgement,D,14,586
+RQ2 role and response judgement,J,27,586
+RQ2 role and response judgement,N,311,586
+RQ2 role and response judgement,X,234,586
+Interview evidence pattern,Any coded emotion,122,130
+Interview evidence pattern,"Explicitly attributed response to goal, pathway, barrier or outcome",110,130
+Interview evidence pattern,Explicit emotion link to reported performed action,43,130
+Interview evidence pattern,"Explicit emotion link to stalled, abandoned or forgone action",9,130
+Interview emotion category,confidence,31,130
+Interview emotion category,disappointment,10,130
+Interview emotion category,discouragement_despair,4,130
+Interview emotion category,excitement_enthusiasm,74,130
+Interview emotion category,fear_anxiety,35,130
+Interview emotion category,frustration_anger,17,130
+Interview emotion category,gratitude,15,130
+Interview emotion category,grief_sadness,4,130
+Interview emotion category,hope,30,130
+Interview emotion category,joy_relief,55,130
+Interview emotion category,other,48,130
+Interview emotion category,overwhelm,11,130
+Interview emotion category,pride,19,130
+Interview emotion category,shame_embarrassment,2,130
+Interview emotion category,surprise,22,130
+Interview emotion source mode,relayed,72,130
+Interview emotion source mode,self_report,113,130
+Interview emotion source mode,unclear,2,130
+Interview link support,co_occurrence,88,130
+Interview link support,explicit_attribution,115,130
+Interview link support,sequence_only,62,130
+Interview link support,unclear,12,130

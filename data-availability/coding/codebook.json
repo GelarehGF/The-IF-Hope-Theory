@@ -1,0 +1,317 @@
+[
+  {
+    "field": "deduplicated_configuration",
+    "code": "P",
+    "meaning": "Pathway linked to this goal only"
+  },
+  {
+    "field": "deduplicated_configuration",
+    "code": "A",
+    "meaning": "Agency linked to this goal only"
+  },
+  {
+    "field": "deduplicated_configuration",
+    "code": "B",
+    "meaning": "Both pathway and agency linked to the same goal"
+  },
+  {
+    "field": "deduplicated_configuration",
+    "code": "G",
+    "meaning": "Neither link coded for this goal"
+  },
+  {
+    "field": "barrier_link_code",
+    "code": "E",
+    "meaning": "Consequential adversity linked to the goal and route"
+  },
+  {
+    "field": "barrier_link_code",
+    "code": "C",
+    "meaning": "Boundary constraint"
+  },
+  {
+    "field": "barrier_link_code",
+    "code": "O",
+    "meaning": "Routine constraint without linked consequential hardship"
+  },
+  {
+    "field": "barrier_link_code",
+    "code": "P",
+    "meaning": "Proposed or incompletely evidenced chain"
+  },
+  {
+    "field": "barrier_link_code",
+    "code": "U",
+    "meaning": "Unresolved barrier link"
+  },
+  {
+    "field": "judgement_code",
+    "code": "D",
+    "meaning": "Beneficiary input redirected others’ work"
+  },
+  {
+    "field": "judgement_code",
+    "code": "J",
+    "meaning": "Beneficiary influence and others’ work documented; redirection unresolved"
+  },
+  {
+    "field": "judgement_code",
+    "code": "X",
+    "meaning": "Partial trace"
+  },
+  {
+    "field": "judgement_code",
+    "code": "N",
+    "meaning": "Pairing unestablished in reviewed passages"
+  },
+  {
+    "field": "response_code",
+    "code": "TERM",
+    "meaning": "Beneficiary-specified revision to a standing condition implemented"
+  },
+  {
+    "field": "response_code",
+    "code": "COMMITMENT",
+    "meaning": "Beneficiary asked for the specific commitment subsequently undertaken"
+  },
+  {
+    "field": "response_code",
+    "code": "ALTERNATIVE",
+    "meaning": "Provider designed an alternative after a beneficiary request or objection"
+  },
+  {
+    "field": "response_code",
+    "code": "SERVICE",
+    "meaning": "Provider offered a route after a stated need, with no prior route displaced in the account"
+  },
+  {
+    "field": "response_code",
+    "code": "OFFER",
+    "meaning": "Provider initiated an offer after a disclosure, with no request stated"
+  },
+  {
+    "field": "response_code",
+    "code": "DESIGN",
+    "meaning": "Beneficiary requirement incorporated into a new design"
+  },
+  {
+    "field": "response_code",
+    "code": "JOINT",
+    "meaning": "Enacted joint reallocation, initiating request untraced"
+  },
+  {
+    "field": "response_code",
+    "code": "ACCESS",
+    "meaning": "Access, acceptance or uptake, with no trace of changed terms"
+  },
+  {
+    "field": "response_code",
+    "code": "REDESIGN",
+    "meaning": "Provider-led or self-directed route, with no specific beneficiary input directing a provider response"
+  },
+  {
+    "field": "response_code",
+    "code": "FEEDBACK",
+    "meaning": "Feedback informed iteration, with no beneficiary-specified change traced"
+  },
+  {
+    "field": "response_code",
+    "code": "NEGOTIATION",
+    "meaning": "Negotiation or proposed terms, with no specific implemented change traced"
+  },
+  {
+    "field": "response_code",
+    "code": "UNTRACED",
+    "meaning": "Participation or consultation, with no distinct enacted response attributable"
+  },
+  {
+    "field": "response_code",
+    "code": "SELF",
+    "meaning": "Affected actor or organization shaped its own route; no distinct provider response traced"
+  },
+  {
+    "field": "response_code",
+    "code": "PROPOSAL",
+    "meaning": "Proposed route; implementation remains open"
+  },
+  {
+    "field": "response_code",
+    "code": "PROVIDER_OPTION",
+    "meaning": "Provider presents an option"
+  },
+  {
+    "field": "response_code",
+    "code": "JOINT_BUILD",
+    "meaning": "Jointly developed route; coded as such in the reviewed record"
+  },
+  {
+    "field": "burden_side_recorded",
+    "code": "Both sides",
+    "meaning": "Work, risk or cost recorded on both actor sides"
+  },
+  {
+    "field": "burden_side_recorded",
+    "code": "Provider or partner only",
+    "meaning": "Provider/partner burden recorded; affected party burden not established in reviewed evidence"
+  },
+  {
+    "field": "burden_side_recorded",
+    "code": "Beneficiary only",
+    "meaning": "Affected-party burden recorded; provider/partner burden not established"
+  },
+  {
+    "field": "burden_side_recorded",
+    "code": "Unestablished",
+    "meaning": "Allocation unestablished"
+  },
+  {
+    "field": "relief_code",
+    "code": "DELIVERED",
+    "meaning": "Specific work, fee or time requirement taken on or removed in reported practice"
+  },
+  {
+    "field": "relief_code",
+    "code": "OPERATING",
+    "meaning": "Operative route changes a cost, task or time condition. Individual relief is untraced."
+  },
+  {
+    "field": "relief_code",
+    "code": "SAFEGUARD",
+    "meaning": "Implemented safeguard limits an exposure. Change in realized risk is untraced."
+  },
+  {
+    "field": "relief_code",
+    "code": "OFFERED",
+    "meaning": "Relief offered, expected or illustrated. Delivery of the relief is untraced."
+  },
+  {
+    "field": "relief_code",
+    "code": "NO_TRANSFER",
+    "meaning": "Specific beneficiary relief unestablished"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "O",
+    "meaning": "Offer or expected benefit"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "A",
+    "meaning": "Access or participation"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "R",
+    "meaning": "Specific consequence reported for beneficiary"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "M",
+    "meaning": "Shortfall or trade-off"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "N",
+    "meaning": "Outcome unspecified"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "X",
+    "meaning": "Historical other code retained; consult local reviewed input"
+  },
+  {
+    "field": "prior_rq3_outcome_code",
+    "code": "",
+    "meaning": "No matched outcome code"
+  },
+  {
+    "field": "voice",
+    "code": "self_report",
+    "meaning": "Reported by the experiencer"
+  },
+  {
+    "field": "voice",
+    "code": "relayed",
+    "meaning": "Narrated by another actor"
+  },
+  {
+    "field": "voice",
+    "code": "unclear",
+    "meaning": "Voice attribution unresolved"
+  },
+  {
+    "field": "direction",
+    "code": "emotion_to_target",
+    "meaning": "Emotion narrated as influencing a target"
+  },
+  {
+    "field": "direction",
+    "code": "target_to_emotion",
+    "meaning": "Target narrated as influencing emotion"
+  },
+  {
+    "field": "direction",
+    "code": "mutual",
+    "meaning": "Mutual reported relationship"
+  },
+  {
+    "field": "direction",
+    "code": "none",
+    "meaning": "No relationship recorded"
+  },
+  {
+    "field": "direction",
+    "code": "unclear",
+    "meaning": "Direction unresolved"
+  },
+  {
+    "field": "support",
+    "code": "explicit_attribution",
+    "meaning": "Narrator explicitly links the elements"
+  },
+  {
+    "field": "support",
+    "code": "sequence_only",
+    "meaning": "Narrated temporal order only"
+  },
+  {
+    "field": "support",
+    "code": "co_occurrence",
+    "meaning": "Co-occurrence without attributed directional link"
+  },
+  {
+    "field": "support",
+    "code": "unclear",
+    "meaning": "Relationship warrant unclear"
+  },
+  {
+    "field": "case_outcome_status",
+    "code": "Already coded",
+    "meaning": "Same outcome already in the corpus"
+  },
+  {
+    "field": "case_outcome_status",
+    "code": "Existing transcript detail",
+    "meaning": "Additional specific detail within a known transcript"
+  },
+  {
+    "field": "case_outcome_status",
+    "code": "Additional named-source evidence",
+    "meaning": "Later named source attributed in the case document"
+  },
+  {
+    "field": "case_outcome_status",
+    "code": "Case-only detail",
+    "meaning": "Case account without independently examined named source"
+  },
+  {
+    "field": "case_outcome_status",
+    "code": "Already coded outside public cohort",
+    "meaning": "Recorded outside the included public cohort"
+  },
+  {
+    "field": "case_outcome_status",
+    "code": "Beneficiary result open",
+    "meaning": "Specific beneficiary result remains open"
+  }
+]

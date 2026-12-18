@@ -1,0 +1,48 @@
+{
+  "case_studies": 13,
+  "cases_with_linked_public_or_supplemental_interviews": 13,
+  "supplemental_interview_episodes": 0,
+  "linked_public_and_supplemental_episode_units": 15,
+  "cases_matched_to_public_interviews": 13,
+  "matching_public_interview_units": 15,
+  "decision_records": 29,
+  "decision_evidence": {
+    "Already coded": 18,
+    "Existing transcript detail": 2,
+    "Additional named-source evidence": 5,
+    "Case-only detail": 3,
+    "Already coded outside public cohort": 1,
+    "Unmatched case source": 0,
+    "Newly located supplemental interview": 0,
+    "Beneficiary result open": 0
+  },
+  "outcome_evidence": {
+    "Already coded": 12,
+    "Existing transcript detail": 3,
+    "Additional named-source evidence": 4,
+    "Case-only detail": 2,
+    "Already coded outside public cohort": 1,
+    "Unmatched case source": 0,
+    "Newly located supplemental interview": 0,
+    "Beneficiary result open": 7
+  },
+  "additional_source_status": {
+    "Named-source addition": 7,
+    "Named source corroborates existing decision": 2,
+    "Case-only elaboration": 8,
+    "Unmatched source": 0,
+    "Supplemental transcript matched": 0,
+    "Later context only": 1,
+    "No new evidence of the event": 11
+  },
+  "records_with_additional_named_source_claims": 7,
+  "cases_with_additional_named_source_claims": 5,
+  "additional_named_outcomes_by_result_type": {
+    "Reported beneficiary perception": 1,
+    "Reported partner/platform output": 1,
+    "Aggregate beneficiary transaction": 1,
+    "Access terms or allocation": 1
+  },
+  "public_interviews_added": 0,
+  "public_pathways_added": 0
+}
