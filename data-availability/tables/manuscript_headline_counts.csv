@@ -1,0 +1,15 @@
+﻿measure,count,denominator,percent,status
+pathway_cohort,199,199,100.0000,Provisional
+interview_units,83,83,100.0000,Provisional
+new_possibility_including_both,139,199,69.8492,Provisional
+provider_goal_and_choice,114,199,57.2864,Provisional
+provider_affected_action_reported,22,114,19.2982,Provisional
+own_specific_consequence,27,57,47.3684,Provisional
+provider_specific_consequence,6,114,5.2632,Provisional
+specific_burden_relief_delivered,16,199,8.0402,Provisional
+linked_emotion,50,199,25.1256,Provisional
+directional_emotion,34,199,17.0854,Provisional
+barrier_or_pathway_to_emotion,27,199,13.5678,Provisional
+emotion_to_goal_pathway_or_action,9,199,4.5226,Provisional
+both_emotion_directions,2,199,1.0050,Provisional
+directional_emotion_interview_units,23,83,27.7108,Provisional

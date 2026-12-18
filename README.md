@@ -33,3 +33,7 @@ The original RQ1 Evidence Explorer remains preserved in the repository history a
 ## Review status
 
 The data are provisional. Author and citation metadata will be provided with the final publication edition. For anonymous review, use an identity-neutral copy of the data-availability folder without the named repository history or historical dashboard.
+
+## Manuscript analysis
+
+The [manuscript cohort tables and evidence register](data-availability/README.md#manuscript-cohort-199-serious-adversity-pathways) cover 199 serious-adversity pathways across 83 interview or panel units. The existing single Python program reproduces all five manuscript tables and the associated cluster sensitivity calculations.

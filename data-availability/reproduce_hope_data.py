@@ -1358,6 +1358,252 @@ def run_semantic_embeddings(package,output,coded,edition,build=False,model_path=
         local_passage_audit(output,folder,coded,package/"sources")
 
 
+# Manuscript-cohort analysis, included in the single-file reproduction workflow.
+MANUSCRIPT_PURPOSES = {
+    "M": "Maintain or restore a valued condition",
+    "X": "Open a new possibility",
+    "B": "Maintain or restore and open a new possibility",
+}
+MANUSCRIPT_ROLES = {
+    "provider_both": "Both goal framing and pathway selection on provider or advocate side",
+    "own_both": "Focal person or venture defines and selects its own pursuit",
+    "affected_both_relayed": "Affected party defines and selects its own pursuit, as relayed",
+    "shared_choice": "Shared route choice or design, including offer and acceptance",
+    "separate_actors": "Goal defined by affected party, pathway selected by provider",
+    "other_mixed": "Other mixed role arrangement",
+    "unresolved": "Pathway selection unestablished or hypothetical",
+}
+MANUSCRIPT_OUTCOMES = {
+    "O": "Offer or expected benefit",
+    "A": "Access or participation",
+    "R": "Specific reported consequence",
+    "M": "Shortfall or trade-off",
+    "N": "Outcome unspecified",
+}
+
+def manuscript_role(row):
+    g, c = row["goal_code"], row["choice_code"]
+    if c in {"L", "H", "U"} or g == "U":
+        return "unresolved"
+    if (g, c) == ("V", "V"):
+        return "provider_both"
+    if (g, c) == ("S", "S"):
+        return "own_both"
+    if (g, c) == ("B", "B"):
+        return "affected_both_relayed"
+    if c == "J":
+        return "shared_choice"
+    if (g, c) == ("B", "V"):
+        return "separate_actors"
+    return "other_mixed"
+
+def manuscript_csv(path, rows):
+    if not rows:
+        raise ValueError(f"Empty manuscript result: {path}")
+    atomic_csv(path, rows, list(rows[0]))
+
+def manuscript_cluster_interval(rows, mode):
+    from random import Random
+    groups = defaultdict(list)
+    for r in rows:
+        groups[r["interview_unit"]].append(r)
+    ordered = list(groups) if mode == "purpose" else sorted(groups)
+    counts = []
+    for key in ordered:
+        group = groups[key]
+        if mode == "outcome":
+            own = [r for r in group if r["role_pattern_code"] == "own_both"]
+            provider = [r for r in group if r["role_pattern_code"] == "provider_both"]
+            counts.append((sum(r["outcome_code"] == "R" for r in own), len(own),
+                           sum(r["outcome_code"] == "R" for r in provider), len(provider)))
+        elif mode == "purpose":
+            counts.append((sum(r["purpose_code"] in {"X", "B"} for r in group), len(group)))
+        else:
+            counts.append((sum(r["role_pattern_code"] == "provider_both" for r in group), len(group)))
+    rng = Random(20261217)
+    estimates = []
+    for _ in range(20000):
+        totals = tuple(map(sum, zip(*rng.choices(counts, k=len(counts)))))
+        if mode == "outcome":
+            rn, rd, pn, pd = totals
+            if rd and pd:
+                estimates.append(100 * (rn / rd - pn / pd))
+        else:
+            n, d = totals
+            estimates.append(n / d)
+    estimates.sort()
+    n = len(estimates)
+    upper_index = int(.975 * n) - (mode == "purpose")
+    return estimates[int(.025 * n)], estimates[upper_index], n
+
+def reproduce_manuscript(package, output, coded):
+    """Rebuild the five manuscript tables and supporting evidence/cluster statistics."""
+    input_path = package / "coding/manuscript_pathway_decisions.csv"
+    if not input_path.exists():
+        return
+    rows = read_rows(input_path)
+    mentions = read_rows(package / "coding/manuscript_emotion_mentions.csv")
+    directions = read_rows(package / "coding/manuscript_emotion_directions.csv")
+    inventory = {r["source_id"]: r for r in coded["inventory"]}
+    cohort = {r["pathway_id"]: r for r in coded["reporting_pathways"]
+              if r["stratum_code"] == "E" and
+              inventory.get(r["transcript_unit"], {}).get("reviewed_source_format") == "interview_or_panel"}
+    assert len(rows) == len({r["pathway_id"] for r in rows}) == len(cohort) == 199
+    assert set(cohort) == {r["pathway_id"] for r in rows}
+    units = {r["interview_unit"] for r in rows}
+    assert len(units) == 83
+    routes = {r["pathway_id"]: r for r in rows}
+    for r in rows:
+        source = cohort[r["pathway_id"]]
+        assert r["interview_unit"] == inventory[source["transcript_unit"]]["interview_unit"]
+        assert r["outcome_code"] == source["prior_rq3_outcome_code"]
+        assert r["burden_side_recorded"] == source["burden_side_recorded"]
+        assert r["relief_code"] == source["relief_code"]
+        r["role_pattern_code"] = manuscript_role(r)
+        r["purpose"] = MANUSCRIPT_PURPOSES[r["purpose_code"]]
+        r["role_pattern"] = MANUSCRIPT_ROLES[r["role_pattern_code"]]
+        r["outcome"] = MANUSCRIPT_OUTCOMES[r["outcome_code"]]
+    linked = {r["reporting_pathway_id"] for r in mentions}
+    incoming = {r["reporting_pathway_id"] for r in directions if r["direction"] == "target_to_emotion"}
+    outgoing = {r["reporting_pathway_id"] for r in directions if r["direction"] == "emotion_to_target"}
+    assert linked <= routes.keys() and incoming | outgoing <= linked
+    assert all(r["support"] == "explicit_attribution" for r in directions)
+    for r in mentions + directions:
+        assert r["reporting_interview_unit"] == routes[r["reporting_pathway_id"]]["interview_unit"]
+    for r in rows:
+        pid = r["pathway_id"]
+        r["linked_emotion"] = int(pid in linked)
+        r["barrier_or_pathway_to_emotion"] = int(pid in incoming)
+        r["emotion_to_goal_pathway_or_action"] = int(pid in outgoing)
+    def count(field, code):
+        return sum(r[field] == code for r in rows)
+    def distribution(labels, field, col):
+        result = [{col: label, "Pathways (n)": count(field, code),
+                   "Share (%)": f"{100 * count(field, code) / len(rows):.1f}"}
+                  for code, label in labels.items() if count(field, code)]
+        return result + [{col: "Total", "Pathways (n)": len(rows), "Share (%)": "100.0"}]
+    manuscript_csv(output / "manuscript_table1_future_purpose.csv",
+                   distribution(MANUSCRIPT_PURPOSES, "purpose_code", "Valued-future purpose"))
+    manuscript_csv(output / "manuscript_table2_actor_roles.csv",
+                   distribution(MANUSCRIPT_ROLES, "role_pattern_code", "Goal and pathway role arrangement"))
+    short_labels = {
+        "provider_both": "Provider/advocate side",
+        "own_both": "Focal person or venture, own pursuit",
+        "affected_both_relayed": "Affected-party own pursuit, relayed",
+        "shared_choice": "Shared choice or design",
+        "separate_actors": "Affected-party goal, provider choice",
+        "unresolved": "Choice unestablished or hypothetical",
+        "other_mixed": "Other mixed role arrangement",
+    }
+    outcome_headings = {"O": "Offer / expected", "A": "Access / uptake",
+                        "R": "Specific consequence", "M": "Shortfall / trade-off", "N": "Unclear"}
+    outcome_rows = []
+    for code, label in short_labels.items():
+        selected = [r for r in rows if r["role_pattern_code"] == code]
+        if selected:
+            cnt = Counter(r["outcome_code"] for r in selected)
+            outcome_rows.append({"Role arrangement": label, **{label: cnt[k] for k, label in outcome_headings.items()}, "Total": len(selected)})
+    outcome_rows.append({"Role arrangement": "Total", **{label: count("outcome_code", k) for k, label in outcome_headings.items()}, "Total": len(rows)})
+    manuscript_csv(output / "manuscript_table3_outcomes_by_roles.csv", outcome_rows)
+    burden = {x: x for x in ("Provider or partner only", "Both sides", "Beneficiary only", "Unestablished")}
+    manuscript_csv(output / "manuscript_table4_burden_allocation.csv", distribution(burden, "burden_side_recorded", "Recorded burden side"))
+    emotion_groups = [
+        ("Pathway-linked emotion unestablished", set(routes) - linked),
+        ("Linked emotion with direction unestablished", linked - (incoming | outgoing)),
+        ("Barrier or pathway to emotion only", incoming - outgoing),
+        ("Emotion to goal, pathway or action only", outgoing - incoming),
+        ("Both directions recorded", incoming & outgoing),
+    ]
+    emotion_rows = [{"Pathway-level evidence": label, "Pathways (n)": len(ids),
+                     "Share (%)": f"{100 * len(ids) / len(rows):.1f}"}
+                    for label, ids in emotion_groups]
+    emotion_rows.append({"Pathway-level evidence": "Total", "Pathways (n)": len(rows), "Share (%)": "100.0"})
+    assert sum(len(ids) for _, ids in emotion_groups) == len(rows)
+    manuscript_csv(output / "manuscript_table5_emotion_directions.csv", emotion_rows)
+    manuscript_csv(output / "manuscript_pathway_evidence_register.csv", rows)
+    manuscript_csv(output / "manuscript_linked_emotion_evidence.csv", mentions)
+    manuscript_csv(output / "manuscript_directional_emotion_evidence.csv", directions)
+    target_groups = defaultdict(set)
+    voice_groups = defaultdict(set)
+    for r in directions:
+        target_groups[r["direction"], r["target"]].add(r["reporting_pathway_id"])
+        voice_groups[r["direction"], r["voice"]].add(r["reporting_pathway_id"])
+    manuscript_csv(output / "manuscript_emotion_targets.csv", [
+        {"direction": k[0], "target": k[1], "pathways": len(v),
+         "interview_units": len({routes[x]["interview_unit"] for x in v})}
+        for k, v in sorted(target_groups.items())])
+    manuscript_csv(output / "manuscript_emotion_voice.csv", [
+        {"direction": k[0], "voice": k[1], "pathways": len(v),
+         "interview_units": len({routes[x]["interview_unit"] for x in v})}
+        for k, v in sorted(voice_groups.items())])
+    own = [r for r in rows if r["role_pattern_code"] == "own_both"]
+    provider = [r for r in rows if r["role_pattern_code"] == "provider_both"]
+    rn, pn = sum(r["outcome_code"] == "R" for r in own), sum(r["outcome_code"] == "R" for r in provider)
+    expansion = sum(r["purpose_code"] in {"B", "X"} for r in rows)
+    summary = [
+        ("pathway_cohort", len(rows), len(rows)),
+        ("interview_units", len(units), len(units)),
+        ("new_possibility_including_both", expansion, len(rows)),
+        ("provider_goal_and_choice", len(provider), len(rows)),
+        ("provider_affected_action_reported", sum(r["action_code"] in {"F","C","R"} for r in provider), len(provider)),
+        ("own_specific_consequence", rn, len(own)),
+        ("provider_specific_consequence", pn, len(provider)),
+        ("specific_burden_relief_delivered", count("relief_code", "DELIVERED"), len(rows)),
+        ("linked_emotion", len(linked), len(rows)),
+        ("directional_emotion", len(incoming | outgoing), len(rows)),
+        ("barrier_or_pathway_to_emotion", len(incoming), len(rows)),
+        ("emotion_to_goal_pathway_or_action", len(outgoing), len(rows)),
+        ("both_emotion_directions", len(incoming & outgoing), len(rows)),
+        ("directional_emotion_interview_units", len({routes[x]["interview_unit"] for x in incoming | outgoing}), len(units)),
+    ]
+    manuscript_csv(output / "manuscript_headline_counts.csv", [
+        {"measure": label, "count": n, "denominator": d, "percent": f"{100*n/d:.4f}", "status": "Provisional"}
+        for label,n,d in summary])
+    statistics = []
+    for mode, observation in [("purpose", expansion/len(rows)), ("role", len(provider)/len(rows)),
+                              ("outcome", 100*(rn/len(own)-pn/len(provider)))]:
+        lower, upper, valid = manuscript_cluster_interval(rows, mode)
+        statistics.append({"measure": mode, "observed": observation, "lower": lower, "upper": upper,
+                           "units": "percentage points" if mode == "outcome" else "proportion",
+                           "interview_clusters": len(units), "replications": 20000,
+                           "valid": valid, "seed": 20261217, "status": "Provisional"})
+    manuscript_csv(output / "manuscript_interview_cluster_sensitivity.csv", statistics)
+    # Audit exact identifiers against the base tables rebuilt before this analysis.
+    used = set()
+    for record in rows + mentions + directions:
+        for key, value in record.items():
+            if key.endswith("evidence_ids") and value:
+                used.update(json.loads(value))
+            elif key.endswith("paragraph_id") and value:
+                used.add(value)
+    known = set()
+    import re
+    for path in sorted(output.glob("*.csv")):
+        if path.name.startswith("manuscript_"):
+            continue
+        for base_record in read_rows(path):
+            for key, value in base_record.items():
+                if not value or not isinstance(value, str) or not ("evidence_id" in key or key.endswith("paragraph_id")):
+                    continue
+                try:
+                    tokens = json.loads(value) if value.startswith("[") else re.split(r"\s*[;|]\s*", value)
+                except ValueError:
+                    continue
+                if isinstance(tokens, list):
+                    known.update(item for item in tokens if isinstance(item, str))
+    # Legacy references remain visible, even when the base release has no matching record.
+    if known:
+        manuscript_csv(output / "manuscript_evidence_reference_audit.csv", [
+            {"evidence_id_or_locator": identifier,
+             "base_register_status": "Present" if identifier in known else "Legacy reference not located in base register"}
+            for identifier in sorted(used)])
+
+    counts = Counter((r["purpose_code"], r["role_pattern_code"], r["outcome_code"]) for r in rows)
+    manuscript_csv(output / "manuscript_integrated_three_way_counts.csv", [
+        {"purpose_code": a, "role_pattern_code": b, "outcome_code": c, "pathways": n}
+        for (a,b,c),n in sorted(counts.items())])
+
+
 def main():
     ap=argparse.ArgumentParser(description="Reproduce Hope coding tables and semantic embedding analyses offline.")
     ap.add_argument("--package",type=Path,default=Path(__file__).resolve().parent,help="Directory containing coding and, for the local edition, sources.")
@@ -1421,6 +1667,7 @@ def main():
                            "Hope_Current_Episode_Profiles.csv":"Episode profiles"},"Hope_Case_and_Emotion_Provisional.xlsx")
     write_case_csv(output/"Hope_Coding_Codebook.csv",read_json(coding/"codebook.json"),["field","code","meaning"])
     run_semantic_embeddings(package,output,coded,edition,args.build_embeddings,args.model_path,args.full_transcript_index)
+    reproduce_manuscript(package,output,coded)
     manifest=[{"filename":p.name,"sha256":sha256(p.read_bytes()).hexdigest()}
               for p in sorted(output.iterdir()) if p.is_file() and p.name!="hope_rebuild_checksums.csv"]
     atomic_csv(output/"hope_rebuild_checksums.csv",manifest,["filename","sha256"])

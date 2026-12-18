@@ -57,3 +57,20 @@ The qualitative coding preceded the embedding audit. The source-to-code decision
 ## Repository file format
 
 This repository distributes the inspected, pseudonymized tables as plain-text CSV and coding JSON, including the numeric embedding vectors. The standalone Python program regenerates both Excel workbooks and all numerical results from these inputs. The prebuilt binary workbooks are kept in the local draft. No original transcript, private vector index or identity key is included.
+
+## Manuscript cohort: 199 serious-adversity pathways
+
+The current manuscript analyzes 199 unique pathway arrangements across 83 interview or panel units, selected from the 583 eligible human-interview pathways. The full-corpus registers and the earlier 185-pathway exact-match subset retain their original scope.
+
+- [Manuscript Table 1 — valued-future purpose](tables/manuscript_table1_future_purpose.csv)
+- [Manuscript Table 2 — goal and pathway roles](tables/manuscript_table2_actor_roles.csv)
+- [Manuscript Table 3 — outcomes by roles](tables/manuscript_table3_outcomes_by_roles.csv)
+- [Manuscript Table 4 — burden allocation](tables/manuscript_table4_burden_allocation.csv)
+- [Manuscript Table 5 — emotion relationships](tables/manuscript_table5_emotion_directions.csv)
+- [Pathway-level coding and evidence register](tables/manuscript_pathway_evidence_register.csv), [linked emotion evidence](tables/manuscript_linked_emotion_evidence.csv), and [directional emotion evidence](tables/manuscript_directional_emotion_evidence.csv)
+- [Headline counts](tables/manuscript_headline_counts.csv), [interview-cluster sensitivity](tables/manuscript_interview_cluster_sensitivity.csv), [emotion target counts](tables/manuscript_emotion_targets.csv), [emotion voice counts](tables/manuscript_emotion_voice.csv), and [integrated RQ counts](tables/manuscript_integrated_three_way_counts.csv)
+- [Evidence reference audit](tables/manuscript_evidence_reference_audit.csv)
+
+The input decisions are provided in `coding/manuscript_pathway_decisions.csv`, `coding/manuscript_emotion_mentions.csv` and `coding/manuscript_emotion_directions.csv`. The same `python3 reproduce_hope_data.py --output rebuilt` command regenerates all 14 additional manuscript tables. Role arrangements are calculated from goal and pathway-choice codes. Outcome and burden codes are checked against the full-corpus register. The 20,000-resample interview-cluster sensitivity uses the original seed and recorded quantile convention. Both data editions reproduce all five tables and the original numerical results. Existing core outputs have not changed.
+
+The manuscript data use controlled categorical fields and existing IDs/locators, with the established aliases applied to legacy locators containing names. Guest names, raw transcripts, direct quotations, source titles and private mappings are excluded from these new files. One legacy RQ2 reference has no match in the base evidence register and is retained with its explicit audit status. The other 833 distinct identifiers/locators are present in base tables. The analysis remains provisional pending independent human validation.

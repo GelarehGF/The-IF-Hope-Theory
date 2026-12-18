@@ -1,0 +1,6 @@
+﻿direction,target,pathways,interview_units
+emotion_to_target,action,4,4
+emotion_to_target,goal,1,1
+emotion_to_target,pathway,5,4
+target_to_emotion,barrier,14,12
+target_to_emotion,pathway,13,12

@@ -1,0 +1,5 @@
+﻿direction,voice,pathways,interview_units
+emotion_to_target,relayed,3,2
+emotion_to_target,self_report,6,6
+target_to_emotion,relayed,13,12
+target_to_emotion,self_report,14,11
