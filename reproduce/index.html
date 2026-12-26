@@ -13,11 +13,11 @@
 <p id="state" aria-live="polite">Ready to verify 29 CSV outputs.</p>
 <div id="links" hidden><a id="archive" download="Hope-results.zip">Download results (.zip)</a><a id="report" download="Hope_Final_Findings.html">Save report</a><a id="figure" download="Network.svg">Save network</a></div>
 <small>Python runs in this tab. The first run downloads a browser runtime from jsDelivr. No sign-in, IDE, API key or transcript upload is required.</small>
-<details><summary>What is reproduced?</summary><p>Seven linked records are consolidated in the 576-unit input. The script checks their lineage, applies six adjudications, computes all comparisons and checks the final CSVs. Human interpretation, recipient grouping and upstream text retrieval are retained decisions. Raw interview material is excluded.</p><p>For offline use with Python 3.10 or later, run <code>python3 run.py</code> from the extracted folder. The script uses only the standard library.</p></details></section>
+<details><summary>What is reproduced?</summary><p>Seven linked records are consolidated in the 576-unit input. The script checks their lineage, applies six adjudications, computes the primary and sensitivity results and checks the final CSVs. Human interpretation, recipient grouping and upstream text retrieval are retained decisions. Raw interview material is excluded.</p><p>For offline use with Python 3.10 or later, run <code>python3 run.py</code> from the extracted folder. The script uses only the standard library.</p></details></section>
 <iframe title="Verified analysis report" sandbox hidden></iframe></main>
 <script>
 const embedded=null;
-const files=['run.py','checks.json','inputs/adjudication.csv','inputs/codebook.csv','inputs/conditions.csv','inputs/episodes.csv','inputs/historical.csv','inputs/lineage.csv','inputs/previous_conditions.csv','inputs/recipient_groups.csv','inputs/reviewed.csv','inputs/reviews.csv'];
+const files=['run.py','checks.json','inputs/adjudication.csv','inputs/codebook.csv','inputs/conditions.csv','inputs/episodes.csv','inputs/lineage.csv','inputs/recipient_groups.csv','inputs/reviewed.csv','inputs/reviews.csv'];
 const $=s=>document.querySelector(s), statusBox=$('#state'), button=$('#start');
 const base="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/";
 let runtime;
