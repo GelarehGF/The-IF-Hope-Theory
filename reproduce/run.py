@@ -482,7 +482,7 @@ def paper(primary,extended):
             out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
     html='''<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Whose Hope? | Figures and tables</title>
     <style>body{margin:auto;max-width:950px;padding:4%;font:17px/1.55 Georgia,serif;color:#163444}h1,h2{line-height:1.15}section{margin:3em 0;break-inside:avoid}img{width:100%}table{border-collapse:collapse;width:100%;font:15px/1.4 system-ui}td,th{padding:9px;border:1px solid #beccd5;text-align:center}th{background:#edf3f7}tr>:first-child{text-align:left}tr:nth-child(even){background:#f6f9fa}.scroll{overflow:auto}b{color:#00685f}</style><h1>Whose Hope?</h1>'''
-    html+=f'<p>Verified five figures and {cells} table cells, including labels and headings. Scroll for all ten exhibits.</p>'
+    html+=f'<p>Verified five figures and {cells} table cells, including labels and headings. Scroll for all eleven exhibits.</p>'
     for key in ('Figure 1','Table 1','Table 2','Figure 2','Figure 3','Table 3','Figure 4','Table 4','Table 5','Figure 5','Table 6'):
         spec,body=panels[key]
         html+=f'<section><b>{key}</b><h2>{esc(spec["title"])}</h2>{body}<p>{esc(spec["note"])}</p></section>'
