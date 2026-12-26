@@ -16,11 +16,11 @@ The unit is a goal-linked pathway. Public files use study IDs and categorical de
 
 ## Outputs and interpretation
 
-Open Figures_and_Tables.docx for ten exhibits in manuscript order, or Figures_and_Tables.html for the browser preview. Network_edition.docx restores the earlier circular Figure 3. The main figure compares the two largest groups (54 and 33). Table 3 includes all 105 pathways.
+Open Figures_and_Tables.docx for eleven exhibits in manuscript order, or Figures_and_Tables.html for the browser preview. Figure 3 links actors to goals, pathways and agency. Figure 4 compares the two largest groups (54 and 33). Table 3 includes all 105 pathways.
 
 * Python recomputes agreement, purposes and roles, burden and relief, entry conditions, outcomes and sensitivity. It verifies 29 intermediate CSVs against checks.json, then checks all 290 displayed cells, including row labels and headings, against the manuscript fingerprints in paper.json. Paper_Table_1.csv through Paper_Table_6.csv retain the printed precision. Manuscript_*.csv contain intermediate values.
-* Figure 1 is a fixed conceptual drawing. Python regenerates the purpose and reporting charts and the earlier network as SVGs and verifies their normalized drawing instructions. For exact print fidelity Word uses the original verified PNGs for these figures. Figure 3 in the revised edition is drawn from the group counts onto fixed typeset axes (axes.bin contains compressed RGB labels). The complete image must match the reference pixels. The printed labels and layouts are edition-specific. A changed dataset requires new editorial checks.
-* layout.zip contains stripped Word styles and a layout with cell placeholders. paper.json contains labels, reference hashes, and the revised layout. Neither contains the manuscript narrative. The report and extended CSVs retain their own diagnostic numbering. Use the Paper_ files for submission.
+* Figure 1 is a fixed conceptual drawing. Python regenerates the purpose and reporting charts and the actor network as SVGs and verifies their chart instructions and 13 weighted actor links. For exact print fidelity Word uses the original verified PNGs for these figures. Figure 4 is drawn from the group counts onto fixed typeset axes (axes.bin contains compressed RGB labels). The complete image must match the reference pixels. The printed labels and layouts are edition-specific. A changed dataset requires new editorial checks.
+* layout.zip contains stripped Word styles and a layout with cell placeholders. paper.json contains labels, reference hashes, and the expected pixel digest. Neither contains the manuscript narrative. The report and extended CSVs retain their own diagnostic numbering. Use the Paper_ files for submission.
 * The network covers 101 resolved roles, with all 22 clear agency holders. Four uncertain choices remain in the tables. Recipient groups are exploratory.
 
 ## Codes

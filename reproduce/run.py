@@ -361,6 +361,34 @@ def printed_rows(primary, extended):
         row.append(sum(map(int,row)))
     return [agreement,compared(2),burden+relief+[sums(burden)],entry,outcomes,compared(6)]
 
+def actor_map():
+    rows=list(csv.DictReader(open('Hope_Role_Weights.csv',encoding='utf-8-sig')))[-13:]
+    D={(r['Source'],r['Target']):int(r['Pathway count']) for r in rows}
+    out=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 710" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">']
+    def label(x,y,s,size=25,color='#18364B'):
+        out.append(f'<text x="{x}" y="{y+size*.34}" font-size="{size}" fill="{color}">{s}</text>')
+    def circle(x,y,r,col):
+        out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}" stroke="white" stroke-width="3"/>')
+    G,P,A='Goals','Pathways','Agency'
+    V,S,T,H,U='Provider','Self-directed actor','Affected actor','Shared choice','Divided roles'
+    centres={G:(376,422),P:(704,422),A:(540,238)}
+    roles={V:(125,248),S:(955,248),T:(540,72),H:(170,628),U:(910,628)}
+    colors={G:'#00766F',P:'#305EA5',A:'#AE4716'}
+    paths={(G,V):(235,400,155,378),(P,S):(845,400,925,378),(G,S):(560,334,730,285),(P,V):(520,334,350,285),(G,T):(316,179,372,74),(P,T):(764,179,708,74),(G,H):(331,578,226,570),(P,U):(749,578,854,570),(G,U):(467,606,652,672),(P,H):(613,606,428,672),(A,V):(385,133,252,145),(A,S):(695,133,828,145),(A,T):(540,174,540,137)}
+    for (a,b),(j,k,l,m) in paths.items():
+        x,y=centres[a];u,v=roles[b]
+        for col,add in [('#FFFFFF',5),(colors[a],0)]:
+            out.append(f'<path d="M{x} {y} C{j} {k} {l} {m} {u} {v}" fill="none" stroke="{col}" stroke-width="{2+D[a,b]*.52+add}"/>')
+    for a,(x,y) in centres.items():
+     n=22 if a==A else 105
+     circle(x,y,115*math.sqrt(n/105),colors[a]);label(x,y-15,a,21 if a==A else 34,'#FFFFFF');label(x,y+16 if a==A else y+32,n,30 if a==A else 43,'#FFFFFF')
+    for a,(x,y) in roles.items():
+     circle(x,y,29,'#16354B');label(x,y,D[G,a],25,'#FFFFFF')
+     label(x,y+56 if a in [H,U] else (y-117 if a in [V,S] else y-50),a,24)
+    for a,(x,y) in {V:(288,169),S:(792,169),T:(540,139)}.items():
+     circle(x,y,23,colors[A]);label(x,y,D[A,a],23,'#FFFFFF')
+    Path('Paper_Figure_3.svg').write_text(''.join(out)+'</svg>',encoding='utf-8')
+
 def comparison(primary):
     """Draw horizontal bars from the reviewed pathways on the fixed typeset axes."""
     import zlib,struct
@@ -425,13 +453,23 @@ def paper(primary,extended):
         name=f'Figure{i}.png'
         data=(ROOT/name).read_bytes()
         assert sha(data)==spec['sha256'],f'Figure {i} artwork changed'
-        if i>1:
+        if i==3:
+            actor_map()
+            weights=Path('Hope_Role_Weights.csv').read_text(encoding='utf-8-sig').splitlines()[-13:]
+            assert sha(str(weights).encode())==spec['weights']
+            Path('Paper_Figure3_links.csv').write_text('Source,Target,Pathway count,Link basis\n'+'\n'.join(weights)+'\n',encoding='utf-8')
+        if i==4:
+            assert sha((ROOT/'axes.bin').read_bytes())==spec['axes']
+            data,pixels,labels=comparison(primary)
+            assert pixels==spec['pixels']
+            evidence['Figure 4 comparison RGB']=pixels
+        if i in (2,5):
             # Compare all data marks and labels, allowing tiny platform differences in trig.
-            drawing=Path({2:'Fig1_Purpose.svg',3:'Network.svg',4:'Fig4_Voice.svg'}[i]).read_text(encoding='utf-8')
+            drawing=Path({2:'Fig1_Purpose.svg',5:'Fig4_Voice.svg'}[i]).read_text(encoding='utf-8')
             normalized=re.sub(r'-?\d+\.\d+(?:e[+-]?\d+)?',lambda m:f'{float(m[0]):.5f}',drawing)
             assert sha(normalized.encode())==spec['drawing'],f'Figure {i} drawing changed'
             evidence[f'Figure {i} drawing']=spec['drawing']
-            if i!=3:
+            if i in (2,5):
                 drawing=drawing.replace('viewBox="0 0 1050 451"', 'viewBox="0 66 1050 385"').replace('height="451"','height="385"')
             Path(f'Paper_Figure_{i}.svg').write_text(drawing,encoding='utf-8')
         evidence[f'Figure {i}']=sha(data)
@@ -444,37 +482,10 @@ def paper(primary,extended):
             out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
     html='''<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Whose Hope? | Figures and tables</title>
     <style>body{margin:auto;max-width:950px;padding:4%;font:17px/1.55 Georgia,serif;color:#163444}h1,h2{line-height:1.15}section{margin:3em 0;break-inside:avoid}img{width:100%}table{border-collapse:collapse;width:100%;font:15px/1.4 system-ui}td,th{padding:9px;border:1px solid #beccd5;text-align:center}th{background:#edf3f7}tr>:first-child{text-align:left}tr:nth-child(even){background:#f6f9fa}.scroll{overflow:auto}b{color:#00685f}</style><h1>Whose Hope?</h1>'''
-    html+=f'<p>Verified four figures and {cells} table cells, including labels and headings. Scroll for all ten exhibits.</p>'
-    for key in ('Figure 1','Table 1','Table 2','Figure 2','Table 3','Figure 3','Table 4','Table 5','Figure 4','Table 6'):
+    html+=f'<p>Verified five figures and {cells} table cells, including labels and headings. Scroll for all ten exhibits.</p>'
+    for key in ('Figure 1','Table 1','Table 2','Figure 2','Figure 3','Table 3','Figure 4','Table 4','Table 5','Figure 5','Table 6'):
         spec,body=panels[key]
         html+=f'<section><b>{key}</b><h2>{esc(spec["title"])}</h2>{body}<p>{esc(spec["note"])}</p></section>'
-    # Preserve the network edition while making the two-column comparison the default.
-    import zlib
-    Path('Figures_and_Tables.docx').replace('Network_edition.docx')
-    Path('Paper_Figure3.png').replace('Network_edition.png')
-    Path('Paper_Figure_3.svg').replace('Network_edition.svg')
-    alt=manifest['comparison']
-    assert sha((ROOT/'axes.bin').read_bytes())==alt['axes']
-    image,pixels,labels=comparison(primary)
-    assert pixels==alt['pixels']
-    evidence['Figure 3 comparison RGB']=pixels
-    Path('Paper_Figure3.png').write_bytes(image)
-    parts['word/media/Figure3.png']=image
-    compare_xml=zlib.decompress(base64.b64decode(alt['layout'])).decode()
-    # Both editions share the calculated table cells.
-    def tables(text):
-        return re.findall(r'<w:tbl>.*?</w:tbl>',text,re.S)
-    filled=iter(tables(xml))
-    assert len(tables(compare_xml))==len(tables(xml))==6
-    compare_xml=re.sub(r'<w:tbl>.*?</w:tbl>',lambda _:next(filled),compare_xml,flags=re.S)
-    assert not re.search(r'@\d+_\d+_\d+@',compare_xml)
-    parts['word/document.xml']=compare_xml.encode()
-    with zipfile.ZipFile('Figures_and_Tables.docx','w') as out:
-        for name,data in parts.items():
-            out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
-    orig,old=panels['Figure 3']
-    updated='<img alt="'+esc(alt['title'])+'" src="data:image/png;base64,'+base64.b64encode(image).decode()+'">'
-    html=html.replace(old,updated).replace(esc(orig['title']),esc(alt['title'])).replace(esc(orig['note']),esc(alt['note']))
     Path('Figures_and_Tables.html').write_text(html+'</html>',encoding='utf-8')
     Path('paper_checks.json').write_text(json.dumps(dict(cells=cells,verified=evidence),indent=2))
 
@@ -500,5 +511,5 @@ def main():
                     info=zipfile.ZipInfo(f.name);info.compress_type=zipfile.ZIP_DEFLATED
                     z.writestr(info,f.read_bytes());(target/f.name).write_bytes(f.read_bytes())
         finally:os.chdir(previous)
-    print('Verified',len(hashes),'analysis CSVs, 4 figures and 6 tables. Open results/Figures_and_Tables.docx or Hope-results.zip')
+    print('Verified',len(hashes),'analysis CSVs, 5 figures and 6 tables. Open results/Figures_and_Tables.docx or Hope-results.zip')
 if __name__=='__main__':main()
