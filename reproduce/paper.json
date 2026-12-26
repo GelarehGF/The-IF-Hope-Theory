@@ -1,0 +1,170 @@
+{
+  "tables": [
+    {
+      "labels": [
+        "RQ1  Purpose",
+        "RQ2  Roles",
+        "RQ2  Burden",
+        "RQ2  Relief",
+        "RQ2  Entry conditions",
+        "RQ2  Progression",
+        "RQ3  Agency",
+        "RQ3  Action",
+        "RQ3  Outcome",
+        "RQ3  Emotion",
+        "RQ3  Emotion direction",
+        "Supplementary burden",
+        "Supplementary relief"
+      ],
+      "headers": [
+        "Field",
+        "Pairs",
+        "Both approve",
+        "Differ",
+        "Both reject",
+        "AC1"
+      ],
+      "sha256": "90be0a2db932fbc4596111362f706503a3885b5180cca836a478056e79f571aa",
+      "title": "Independent Review of Computational Proposals Before Adjudication",
+      "note": "Note. Each pair represents one field on one record. AC1 assesses the two reviewers’ decisions about the proposal. Several fields can refer to the same pathway. The two supplementary rows concern revised codes."
+    },
+    {
+      "labels": [
+        "Preservation or restoration only",
+        "New possibility only",
+        "Both purposes",
+        "Provider-shaped",
+        "Self-directed",
+        "Affected actor, relayed",
+        "Shared choice",
+        "Divided roles",
+        "Choice unresolved"
+      ],
+      "headers": [
+        "Category",
+        "Primary, n (%)",
+        "Sensitivity, n (%)"
+      ],
+      "sha256": "17d342af565a7613583c5fa96901961b73fe198475a8d5ba8afada2e31190e3a",
+      "title": "Valued Futures and Role Arrangements Across the Two Cohorts",
+      "note": "Note. The first three rows classify purpose. The remaining six classify roles. Each set sums to 105 primary or 114 sensitivity pathways. Rounding affects totals."
+    },
+    {
+      "labels": [
+        "Provider or partner only",
+        "Beneficiary only",
+        "Both sides",
+        "Delivered",
+        "Operating",
+        "Offered",
+        "Safeguard",
+        "Burden persisted",
+        "Insufficient evidence",
+        "Pathways"
+      ],
+      "headers": [
+        "Category",
+        "Provider",
+        "Self",
+        "Affected",
+        "Shared",
+        "Divided",
+        "Unresolved",
+        "Total"
+      ],
+      "sha256": "b48c0098c36634a761ea754559a6126280faaac2853e66ef075c0ea289ca5a66",
+      "title": "Burden and Relief by Goal and Route Arrangement",
+      "note": "Note. The columns refer to who shaped the route. The first three rows classify burden and the next six classify relief. The final row counts distinct pathways."
+    },
+    {
+      "labels": [
+        "Focal entry or use reported",
+        "Aggregate or process proxy",
+        "Proposed or illustrative access",
+        "Focal access untraced",
+        "Progression under this restriction untraced"
+      ],
+      "headers": [
+        "Evidence of progression",
+        "Conditions",
+        "%"
+      ],
+      "sha256": "c6b76b9e4185e368daeb3a40e6c1246000ecad23a326715686406273463e985e",
+      "title": "How Far the Accounts Trace Entry Under 94 Conditions",
+      "note": "Note. The unit is an explicit condition in the wider register. A process indicator cannot establish that a particular person entered."
+    },
+    {
+      "labels": [
+        "First person",
+        "Group member",
+        "Relayed action",
+        "Participation expected",
+        "Action unestablished",
+        "Total"
+      ],
+      "headers": [
+        "Position",
+        "Expected",
+        "Access",
+        "Result",
+        "Shortfall",
+        "Unclear",
+        "Total"
+      ],
+      "sha256": "94d385787b579da2fc6894a97d70f8e563c5cf52ea41e9b6067747504100be09",
+      "title": "Narrated Outcomes by Action and Reporting Position",
+      "note": "Note. Expected denotes an anticipated benefit. Access includes participation. Result denotes a specific reported consequence. Shortfall includes trade-offs. All cells count pathways."
+    },
+    {
+      "labels": [
+        "Any new possibility",
+        "Any preservation or restoration",
+        "Delivered relief",
+        "Clear agency",
+        "Specific consequence",
+        "Linked emotion"
+      ],
+      "headers": [
+        "Category",
+        "Primary, n (%)",
+        "Sensitivity, n (%)"
+      ],
+      "sha256": "7d18b738dd442882f925185519ee701c9db82aee82aa5de4ddab3e5a63047d5c",
+      "title": "Sensitivity to Inclusion of Nine Program-Linked Pathways",
+      "note": "Note. The primary denominator is 105. The sensitivity denominator is 114. The purpose rows overlap. Both cohorts represent the same 57 interviews."
+    }
+  ],
+  "figures": [
+    {
+      "title": "Who Shapes a Pathway and Who Reports Progress?",
+      "note": "Note. The two arrangements illustrate how authority can persist even as access expands. Roles can overlap, and affected actors may negotiate the terms of entry.",
+      "sha256": "77d3cd3f3a7937525c243879ba8f7df95528b81ea48dc0a0c47eb4db8195750b"
+    },
+    {
+      "title": "Pathway Purposes in the Primary and Sensitivity Cohorts",
+      "note": "Note. The first three categories are mutually exclusive. The last two rows include every pathway that opened a new possibility, calculated within each role group.",
+      "sha256": "e81f3fd12f33e1b5e2ce50067ae214f9f0159ae942323f632c02e65b92cbacb3",
+      "drawing": "ecd495580fc70d72bc5322b9baebc578d92fd0cd26582c64e9bfdc5dcc28c74a"
+    },
+    {
+      "title": "Hope Theory, Actor Roles, Burden, and Relief",
+      "note": "Note. The 101 pathways with a known role arrangement contribute to the outer groups. The central counts retain all 105. The recipient summary is an exploratory interpretation of 18 delivered pathways, separate from the reviewed relief codes.",
+      "sha256": "22bee33dfe1fb742c6d4101a71c9842ed104c64c62498d30c17fa5b54478b79d",
+      "drawing": "59c3de545f67e646b65c15e2d77d22e5da31ae24d726d7521d581693a86f43ef"
+    },
+    {
+      "title": "Reported Consequences by Speaking Position and Evidence of Agency and Emotion",
+      "note": "Note. The first three percentages use the number of accounts in each reporting position. Clear agency and linked emotion use all 105 primary or 114 sensitivity pathways.",
+      "sha256": "4f49720547be61084b6fc7264965c29326c599e5ff8378a8af3f1853bcb28602",
+      "drawing": "6d5ddd26733192bdce3ec04b1adf6debd255a54bc8e3ca657475f63eeca84b84"
+    }
+  ],
+  "layout": "d558d36e30f5e08db574e96b30389612008baf8f11a3419246e406d9557a78c6",
+  "comparison": {
+    "title": "Burden and Delivered Relief in Provider-Shaped and Self-Directed Pathways",
+    "note": "Note. Bars show percentages within each column. Counts appear in parentheses. The first three rows divide pathways by who carried the burden. The last row records a separate outcome. Table 3 includes the other 18 pathways.",
+    "pixels": "863c51fcd6354f087e7097c511e57ca59d9b323bec02a75d0e12adf0adb99dfb",
+    "axes": "73ccc3b798f097cfd75bd239fb4669637efed08d2cd1a2d305daf9a89deb54bf",
+    "layout": "eJztXVtz2ziy/isob+0+TUTdLWs3OWs74yRVnqzLzpl9nIJIUMKYIngA0JLm158GSOpKyxJjxaiwUzMiCRCNRn/djW4TJP41GwbCT6cs1mQ+jWI1nCX++7OJ1snQ85Q/YVOqGlPuS6FEqBu+mHoiDLnPvJmQgddutpr2LJHCZ0rxeHxN4yeqznJy/vwwaoGkM2hsCHY9f0KlZvMVjdbRRHrehTfYJdSuQAhG2G7tkuocTarvGa52CHUrEQKudij1qlEqGVy/GqX2LqXzapQ6u5QG1SjtqNN0V8FFwmKoDIWcUg2XcuxNqXxMk3dAOKGaj3jE9QJoNvtLModQyXj6mJuYbQ+U9aQgQnn8WGFY0GpJYdoJjqZw7k1FwKJOUFARLDqMCDS+8NhcR0oXbWVVQUgWgWhFrCY8WTqMWdI60CCec0Afs3GuCB7CXy6caZSx9gLF8fdx+EmKNFlR499H7ctKGWaJ+j5aDxOasKVSvD9LZTzMCb1bEjJGMcwI5YeixdO+Fk/TaMlnq3kAbcPassUhIG6OpcByCka26riScq1zfqCTLQi0dwj0fXbgpFjQGOQ0PH/lxQwdfqDlF3T6Szo8WKNTjZk1AirQweQoKu1Crp5pSzWdUDXZpBge6JEKit01iplSRMJ/XKfJjhtob0lwMd2Qe5Aex1mnIGQOpvmSVnwcS83+UvZTf/hlHAtJRxHQALUmoJnEjpJkqmEOJNM2UmBECtESOwxinO3Zh3/NhiMRLMwxsT930hweGUu+gqv3zIVKqA82RWZDGmoGLn/QPIMKb3l39pOdj7Ka/Ep/uOHjVDLSMoU6q8qavl6XfKvL/04Esc5MEUruYMad0QWhcUBMxT1LhNSK3EkxluAs/qcqYxE3CLa7zbP84j41cNBUi7NtvmfDP30oe6Kg1z7MgUyWjCafhuA0GfLYUCym+QqT2LrjS/hBUc8WBWilAbkzyw8M36QJJqLv9wadPgyL+Iv3Z53WoN/sDuwYE5NO3EliPFP7jMR0CuK4y6gQKAiY8kEilwTc9BMPmCQ+jYlimoA8psoiZMICg5XQE6hPmFQi/sffBu3W+T8VYXMo4Cz2WYNcQsMofBdwyXzNAkJ9LTKCths+YiRJpUoNVpSMBY1IGps+zUhkTKNoQfg0EQra+hCGaAkCA0HkI/G/Pn2SNJlw/0bCOAxKdDheK7kF/6JILK4nNB6zS5UAG+/PWhms+9uvnX4E70dSuRsEHAMPnBmIs5P4CSRuujMXwEWOR7PAI2w1EohmvNUN5nbD9U7rUcSTGx5Fhl9zTuSQTUcMqMkvQbdraNAhCI5pf2JOQ7j3HsRgiK1VeJu0zJVKMoHMQzk1R/B0ZG6ZXJhfSxhw2qtu3qp5IpX+xMSUmBPgDng4K0aUdeUtZeRtyH79OgMuMzxrm0t73O8abuF+dahvMhZpfQhAkYD7YfIJIPwqNKj0hiPKf/SHbxNG9EwQKqXRNBNBKwKSTI3KakYmYkbA50yEhCTFGoCxGq40YU8sJhTsyjdBkbEesDDVIPciAs9o7hRPTEY0+cWaHg3DNVNSZAqGGLOx0Nx0ow0b1kxFSIAHuWgc5zgTOmZXktHHKwZazQ6eP76ZWe646eOwWeILuAOwssD4tXv2xNnMDO0acr5U29QEXAZMEuAiaKRIxjW5DP5MA+7b+lKW9CjKD3k/o+hBL2AEufe/AzHYIWXTAlT/F6ogwm01B007lehFAsoRzOnyjlu6EKleVoV8zoJl5TWLot9o1pdIMlrnvRJCEQv1nuqR0BpM6PkbJB9Pnifg7TADfAvxWIy72W/b0YUcbPRemAHbeZPmV6vKaxGl0zgvMfUbBbH4fAXamjePxe/F1ZKHpdw/SR6Y0zEcgUbGevu8nc/IG8WtznmnpLjd7PTL7u62u2XFg24ZkVa32V2xV3ClMzZzdfTjcENNWs3Vv9cQmwiCXFL20riG9Wuo/rxVvX5d9H6z01FRc7vdYc7hbou8YrOBFRp4JP2QRFwXqv2ZUZixX6jzVkLUfvZbXP13DfISw/KvIJ4GX7kyHSt6kz6CecKl+gumH3uSOWxLxReRgCjm+uJj++P1hmVVbL00vIrtC7us1NzbkIO3kt66a90JxpchrxHudvyrbxlgm/OW+/SlF8iK1V9LPR+crbnlcsf93N25LhkXLllwV8wvGbgf/t36o/lH898lTtpbaUqpvlhfcEp9QcQrI57j2qqCq3XmiKvLuLYr2auZjRFXl3HtVMLVhFOIq8u4dqvZaxPt1W1ce3tw9Va5y0YGsxGhr1+9ToSOQfYLKvGqKtDaDp2BiBQi/FXKJU5jSacPmsqCjcOoey9Q/DUOir+Nv06ojtAfC/3JomuE4lgoThYQIxTHQnGyGBahOBaKk4WdCMWxUGCkWHMVaGOkWF/oMVJ0BgqMFJ2BAiNFZ6DASNEZKDBSrLkKdDBSrC/0GCk6AwVGis5AgZGiM1BgpOgMFBgp1lwFuhgp1hd6jBSdgQIjRWegwEjRGSgwUnQGCowUa64CvbeOFA+mV/rmr3ekE8GA8wQahAGnM1BgwOkMFBhwOgMFBpzOQIEBZ81VoP/WASdGim8HPUaKzkCBkaIzUGCk6AwUGCk6AwVGijVXgXOMFOsLPUaKzkCBkaIzUGCk6AwUGCk6AwVGijVXgQFGivWFHiNFZ6DASNEZKDBSdAYKjBSdgQIjxZqrwAVGivWFHiNFZ6DASNEZKDBSdAYKjBSdgQIjxZqrQGtn8xsMFWuEPcaK7mCBwaI7WGC06A4WGC66gwXGi3XXgTff8eVgevgmtbMqhGGnO1hg2OkOFhh2uoMFhp3uYIFhZ911YGf7GIzf3hALjN/cwQLjN3ewwPjNHSwwfnMHC4zf6q4DO5u6YPz2hlhg/OYOFhi/uYMFxm/uYIHxmztYHBC/mcMoOmok7d7mSNic+s+No102DK/obHtEfGsUX4VmjY0h5D/lDwk/kF+pPyEJ5ZJIZotjrYiIGQk5iwI4sxeS+YBkg1xetwhVipn/iJ4womcCKp84mwHM//jboN06/ycJmM8VF7EidCRSbW9MpEiEolGDPLAnJmmUdaAIBLxAIWSSaGHvVHQKt1M9mdFFg3zLO1FpkkRsCuxRuSBSzKCliH0mY9u/YgFcB0w1SvDbROqRseQrm2fhdkLH7Eoy+njFQiGZ95zmjLbk/I2OIkbax3RWTngbwN9plMJYblKdAhqExgG5F9DVpZQ0HlsBKHLpS6EyAL6BbK7FREitSpnJVRUOeQ+j6EEvgGCubncgADuY3H+MosLBNAfN0txiFN3ShYG1qAr5nAXLymsWRb/RrC+R5LRKs5Q8MbETS1n90n09S6FwUM+Q8HYYAt6FeCzG3uxnVEMulb4Xhoq1U5pfrSqvRZRO48Ko6VZBLD5fAVB581j8XlwteVjK/pPkgTkdwxFoZLz3mp1mNqCN4nb/oqy4A8CsKBcEt3LKONxAudVc/XuNEYsgyAdpL8Gi4/VrqP68Vb1+XfR+s9NRUXO73WHO4W6LvGKzwU4mbUX1mVGYjF6oeznntmi9MPNmml9x2q1hwr4+FY6W5rlnQof5uv3HzoruA9M7Y1enBLBWEFTKsK0PQwheCYJ9ifUJ/uh4iAOspw8rg2dnGeHrOamfS0wncyQ/l5jQ2B2Gp+LijboZe8V1FXUz9v1LHtDY3xieik/66mbsFR/C1c3Y9z8fQ2N/Y3h2duBGYy8XExr7QWJCY3cYnp1NVNHYy8WExn6QmNDYHYZnZwM7NPZyMaGxHyQmNHaH4dnZgwiNvVxMaOwHiQmN3WF4draRQGMvFxMa+0FiQmN3GJ6dL4GjsZeLCY39IDEdYOzm8POsBDcrre36S6InkrF8jXVEleLhgiSpTIRi2YJsyaaUx2aQis9X90gRMdXIlpQrpolKp8qs6m41eySRfGpWbgtJWq0uVMeKa/7E9aJY6w0t70UaB4YsDUPma9NY0+j713SXgDIog/6Zxd43fJzKI1d7H9nlNnp3mUzIXSZ2RXhsl3vf5WI068If1mS4bwn4ARzm2tndfuMi1eJsewCz4Z9+oaI+i6GmZFiBpDMgDafJkMeGotG6WA3p+7OJ1snQ85Q/ATVSDZGwGOoAqinVcCnHXt56GnntZrPvGWU7y9sn3K9AAVqZ9fRnlh8YPrBN/Dn4ld6g0zeezV+Y4bfOB92uHWMyDAQ4EMID8H1nJKZTEMddRoVAQcCUDxL5T5gpd67Bv5BulxhuNfzPAqPsYF8alDAg1LyvEABeIv6FdC6IYdoWx2xGAGPFRzwyUNLIvHFhAG63ScADAn51ktndutX4FnHQCz9KgRsSGxnTIOuBRiurysfjf336JGky4f6NhNEYrOhwvFZyK/xHICOuJ+ZFg0uVgAUuF7Hvb792+pFqSlLJvwskODNAZyfxE8jddGcugIsclWaBSthuJPHYsFncYG43XO+0HkU8ueFRZPg150QO2XTEgJr8EnR7hgYdKi2Z9ifmNIR770EMhthahbdJy1ypJBPIPJRTcxRhSOaWyUU+y1Cjd3uVzls1T8ANf2IwmZoT4I5lk4S36spbysjbkP36dQZcZn7WQpdWud9B3ML96lBXVT6b2NmHlE4/H7YnGp9qNhaSm9ddwLqmqU5pFC0Im4NqK/6UTzpmpX/2vpGZmHK9J+ZlouUUAgSpftayfoGeIj+NoLuAzLiegE9lZq4y8xYZS5EmP/Ttoc4xnR02bVylEADF2VtDLOIsJKMF+STAHWQvEqV6402iUgaceGPovFdCaPXCUGn1+vtCpTesvS5UUu/tMOPm20LtZreTjWejuNW+6JUVw7+yYgjoS4m0z0uLu6XF3V4p7dby7Up8QekNXlACBXnx1WB8QemUbyWPlj4jK37Ft5Q7Vd96sv7hlFqBuH4vrpX+MmMdPOLqMq7VPnxiZmjE1WVcq31ExYRYiKvLuFb7IIuJkRFXl3Hd93GX53E1SQ7i6jKu/YpxE86vbuN6/oM/pnlA3oyp74/7IFen6rvzh6S6CMWxUJwsO0UojoXiZAklQnEsFCfLARGKY6E4WdqGUBwLxckyLYTiWChOlhwhFMdCgflMzVWg6t5OmM+cAArMZ5yBAvMZZ6DAfMYZKDCfcQYKzGecgQLzGWegwHym5ipQda8zzGdOAAXmM85AgfmMM1BgPuMMFJjPOAMF5jPOQIH5jDNQYD5TcxWo+JFnzGdOAQXmM85AgfmMM1BgPuMMFJjPOAMF5jPOQIH5jDNQYD5TcxWouI8F5jOngALzGWegwHzGGSgwn3EGCsxnnIEC8xlnoMB8xhkoMJ+puQpU3KoL85lTQIH5jDNQYD7jDBSYzzgDBeYzzkCB+YwzUGA+4wwUmM/UXAUq7kaK+cwpoMB8xhkoMJ9xBgrMZ5yBAvMZZ6DAfMYZKDCfcQYKzGdqrgIVN1zHfOYUUGA+4wwUmM84AwXmM85AgfmMM1BgPuMMFJjPOAMF5jM1V4ELzGfcgQLzGWegwHzGGSgwn3EGCsxnnIEC8xlnoMB8xhkoMJ+puQq0mpjQOIQFZjTuYIEpjTtYYE7jDhaY1LiDBWY17mCBaY07WByQ15jDKDpqJO3e5kjYnPrPjaNdNgyv6Gx7RHxrFF+FZo2NIeQ/msynUYFYIpli8omdfSDfJowAduk0VkSykEmiBZlNBFETmrCAaKiXIgWq9taQS6WhUDJTPFPEj6hSPFyQUQpQx4TGWZuYzTVRfL66QbKIs7AgE9PIEIC+01grEnCleexrklA9mdGFapTgsCnxR8aSr9CLFWNCx+xKMvp4xUIhmfecBoy25HXDx6lkpHNMb+WUt5G4WsnjI4z8iUmQ5r2VAeExuZPiiYNtvHvI5Gzue2BR+O4jl8zXUHKXS+I4QezoYXddEbvbJpVqkenhn36hgD6LoeHZ7kADSWdAGk6TIY8NEaNTsRrS92cTrZOh5yl/wqZUNUTCYqgDKKZUw6Uce3nraeS1m82+N6U8PsvbJ9yvQAFaacDuzPIDwwe2iT8H19QbdPoDGKi/eH/W6fb63Y61KbgrEOCDCA/en4FBxnQKErjLqBAoCJjyQWAFMooICeoodWzOaSRgvD6VkudWkSs8YNk7b3T/TkRIkgLU3HiWykyuWMxC7nMKzbeJcW2I9PuNc0tEGS0ICi1YkTB2A3abQDloE3BbKFVmWERSDaRnUEQuGp2/W43qdOCskY/e//r0SdJkwv0bCWM3yNLheK3kVviPisTiekLjMbu0XYGrzFRhf/u1049UU5JK/l2QwplRi+wkfgKUTHfmArjIMWwWGMZs1mkk8dgwWtxiGhi+d9qPIp7c8CgyHJtzIodsOmJAT34Juh1Dgw6Vlkz7E3Mawr33IAhDbK3C26RlrlSSiWQeyqk5ijAkc8vmwvxawsYr7lNSb9U8AU/7icH8bU6AO5ZNGd6qK28pJW9D+uvXGXSZuVqLXlpxiUPZ48/Kpw873ZDS+ebDFQWzURPw8QmTxqmAiwb95HoC2s6oP8nnnQa5zuYAmiSMSmMLYHVw/wR6Uc9MOwE3hra0DjJa2Elr1z6z9jAHaTvdgBQhJIG+wMygFzAZApObL6ZmfqOjCKYCYMCPUnAGloqAH0lagx89MWXMdF9/XvoMUrgBMZvBXfr59PtNArDk11jLBfnfGDwYuegCLHHANRdx+RSUB0FwyEmPoge9AKbzeeQORm5HkUemo6gIXZuDZrMsdh1Ft3QBcCyrQj5nwbLymkXRbzTrSyRFelhGKf9TsKkflNUvA+NnKRSh7zMkvB2GgHchHouxN/sZVau398JQsRMvza9WldfWBopwkW4VxOLzFfjxvHksfi+uljwsZf9J8sCcjuEINDLez1vn2dy3WdxuD/olxa1Ot72iXBDc+it+HG6g3Gqu/r3GiEUQ5IO0l+yJxevXUP15q3r9uuj9ZqejouZ2u8Ocw90WecVmg51nF1ZUnxkFm3mh7uWnHBatF3K6TPMrJnQ1fESynmSNlua5J1WETLD7R8WHG9auTglgrSCo9kzD+DCE4JUg2Pcow5u9+mPeQxxgPX1YGTyt0zmpn0tMJ3MkP5eY0NgdhqeNxn6YmNDYDxITGrvD8HTQ2A8TExr7QWJCY3cYnoo7xdbN2Kvu4lozY9+/wyoa+xvDU3EbtboZe9Utzmpm7Pu3H8uN3Rx+rvVKaWyWTChCY8Lm4Kh8uPSLh5Xm+bF5tjkzCzGIZGOuYHwNcmlWZ/hMKbgh4D7VQhLwdLHQhClNRxFXE2hINaF21Qf304hK8+xaAVG7JoYFP/Thb++YzsoJb4rbPtFi5vEuC+4K1rwcCCrN0/CA/Cd7HG4fqV/6VqJmJck9SwQIBTTmTigr6FLunHgofF72hsnqmXBp9foj4dIb1p4Il9R7O8y4+UC43Wmflz357XWbZcXdZundnWfuvigv7pQ9g261+1182Px2D5utJrwwV+LD5lOuXR4tnUNW/IprmXtVn2BbR3BKrUBcvxfXapGx8eSIq8u4VnxtEO3VcVyrvYJoYinE1WVcq73OaIJhxNVlXKu9GmmyGcTVZVz3vWZ5gr+LH5JfYYr0417v7FVdL3dISoRQHAvFybIYhOJYKE6WeCAUx0JxslwBoTgWipOF9wjFsVCcLCJHKI6FAoPomqtAxXXoGESfAgoMop2BAoNoZ6DAINoZKDCIdgYKDKKdgQKD6JqrQMX3uzCIPgUUGEQ7AwUG0c5AgUG0M1BgEO0MFBhEOwMFBtE1V4GK701jEH0KKDCIdgYKDKKdgQKDaGegwCDaGSgwiHYGCgyia64CFb9HgkH0KaDAINoZKDCIdgYKDKKdgQKDaGegwCDaGSgwiK65CvQxiHYHCgyinYECg2hnoMAg2hkoMIh2BgoMop2B4oAg2hx+ng/Z/jpPsh1+AxYLs3MvNR9a1dznif0O68juGKwbZpPO7Ku1+a6k2cdpzV1cxA1yz1Qa6RUVYrbt5SH3ibSfbAVSvogV+7+UxT5rkIcJFIY0itb2OZU0YO9EGCroDSp8FkUq25n79bY9LUFqUPZh41yioy355ht1H7Uh6pFdbkN6X8jveiU/+1nchwQGxtc+hWu/kPur2ZEWbjF7OF+O4WyRFU/Fs1/LPYDvfRt3bw/rp93Fu91tnQ+69nOxG7t4d7d38e4ud/G+XNnBmvrnewybTbdj0u032nbHbfu51nf5l55pvifuL9nm2aZ+LEWavJuabaLlst6C22tc2Dski+jC7OJeVOYfoU4kn1K5ABaM1f30G3GH3VfahtvuTvujt+Fe07K33YZ7zSPcwv3qUI91/B7d23trr+/UnSpmdThOrd6Dlq9rt93AWy4/Cp7knrBBriOziTddOUAY8iOYBsv8oCVrZp9Ws7c0DyFJq9UlisWGyhPXi7fZbrt/TGeHQLLvi+sPa6PVgnwxs7EyEgJJfzVu+U4K0J7pu9tMgHe5REp5dOK767gZd9F96bfXuxcXg2xAm59kP2/2Soo7zYvzFWX8PvqP/j66ReuFNA+/j370NiYrD7w0zz3ZIySH/cqbcRu7OiWAtYKg0p/VrQ9DCF4Jgh+8sdchDrCePqwMnqqbcR/gpH4uMZ3MkfxcYkJjdxieqptx18zYK36grG7G/sM340ZjPwaeqptx18zYK35IpW7G/sM340ZjPwaeqptx18zYK77wXTdj/+GbcaOxHwNP1c24a2bsFV9Mq5uxH7QZNxr7W8FTcZF+3Yy94gL6uhn7/sXtubGbw8+zYPHb2noms9pwymOqhSRcmbUcDVu/voJj+55WN7snSWUiFCNSzBQRT0xGNGmQK6En+TIpZdaVmH5jbRegKDplpHdOuFnR9sTZ7JlFIYr5Osd0/PAXyRcU5EvnJuZ9m0Gxb3ky/o1Ko64iyZZAmFusfr0/O89WC2Tauqo1nnRZObHPkYun2UJYHLvZjeNUrz/oAU1U68qZ2QXXEbsbZ5AUfHum02BhTwLhp1MQwIf/B91A8R8="
+  }
+}

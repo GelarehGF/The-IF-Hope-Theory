@@ -1,7 +1,7 @@
-# Whose Hope? Reproducible analysis
+# Whose Hope? Reproduction package
 
-**[Run the complete analysis in your browser](https://gelarehgf.github.io/The-IF-Hope-Theory/reproduce/)** · [Methods and code definitions](reproduce/README.md) · [Python script](reproduce/run.py) · [Coded inputs](reproduce/inputs/)
+Open the published analysis page and select **Run analysis**. For a downloaded copy use the self-contained reviewer page or run `python3 run.py` inside [reproduce](reproduce/). Python 3.10+ needs no extra packages. The browser uses a pinned Pyodide runtime.
 
-Open the analysis page and select **Run analysis**. The browser calculates all three research questions and checks 29 CSV outputs. Download the tables, weighted network, four charts and full report as one ZIP. No IDE or sign-in is required.
+The **Download Word file** button returns four figures and six editable tables in manuscript order. Figure 3 compares provider-shaped and self-directed pathways. The ZIP includes the earlier network edition, checks, data tables and the extended report. [How the figures and tables are verified](reproduce/README.md)
 
-The final study uses 105 primary pathways across 57 interviews and a nested 114-pathway sensitivity cohort. The release reconstructs the reported results from reviewed decisions, including six supplementary adjudications and pre-adjudication Gwet’s AC1. Raw transcripts and reviewer narratives are excluded. For blind review use the separately supplied anonymous bundle, since public repository metadata identifies the account.
+The analysis covers 105 primary pathways across 57 interviews and a nested 114-pathway sensitivity cohort. Only coded inputs are included. Use the detached reviewer package for blind review. Repository ownership and commit history are public.

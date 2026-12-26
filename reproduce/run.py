@@ -327,6 +327,157 @@ def manuscript(g,s):
     assert [x['Percentage'] for x in eq]==[70.5,10.0,39.3,33.9]
     write('Equal_interview',eq)
     write('Manuscript_1',list(csv.DictReader(open('Validation.csv',encoding='utf-8-sig'))))
+
+def printed_rows(primary, extended):
+    """Calculate the cells at manuscript precision from the reviewed records."""
+    def matrix(i):
+        with open(f'Manuscript_{i}.csv',encoding='utf-8-sig',newline='') as f:
+            return list(csv.DictReader(f))
+    def rate(count,total):
+        return f'{count} ({100*int(count)/total:.1f})'
+    totals=[len(primary),len(extended)]
+    def compared(i):
+        return [[rate(r[k],n) for k,n in zip(('Primary','Sensitivity'),totals)] for r in matrix(i)]
+    agreement=[]
+    for r in matrix(1):
+        n,aa,ad,da,dd=(int(r[k]) for k in ('Pairs','AA','AD','DA','DD'))
+        p=(2*aa+ad+da)/(2*n)
+        chance=2*p*(1-p)
+        ac=((aa+dd)/n-chance)/(1-chance)
+        agreement.append([n,aa,ad+da,dd,f'{ac:.3f}'.lstrip('0')])
+    roles={r['Code']:list(r.values())[3:] for r in matrix(3)}
+    burden=[roles[k] for k in ('Provider or partner only','Beneficiary only','Both sides')]
+    relief=[roles[k] for k in ('DELIVERED','OPERATING','OFFERED','SAFEGUARD','NO_TRANSFER','INSUFFICIENT_EVIDENCE')]
+    def sums(rows):
+        return [sum(map(int,col)) for col in zip(*rows)]
+    assert sums(burden)==sums(relief)
+    conditions={r['Progression']:int(r['Count']) for r in matrix(4)}
+    order=['Reported focal entry or use','Aggregate or process proxy','Proposed or illustrative',
+           'Focal access untraced','Untraced for this restriction']
+    entry=[[conditions[k],f'{100*conditions[k]/sum(conditions.values()):.1f}'] for k in order]
+    outcomes=[list(r.values())[1:] for r in matrix(5)]
+    outcomes.append(sums(outcomes))
+    for row in outcomes:
+        row.append(sum(map(int,row)))
+    return [agreement,compared(2),burden+relief+[sums(burden)],entry,outcomes,compared(6)]
+
+def comparison(primary):
+    """Draw horizontal bars from the reviewed pathways on the fixed typeset axes."""
+    import zlib,struct
+    groups=[[x for x in primary if x['role']==k] for k in ('provider_both','own_both')]
+    metrics=[('burden',x) for x in ('Provider or partner only','Beneficiary only','Both sides')]+[('relief','DELIVERED')]
+    counts=[[sum(r[field]==level for r in group) for group in groups] for field,level in metrics]
+    totals=list(map(len,groups))
+    labels=[[f'{100*n/d:.1f}%  ({n})' for n,d in zip(row,totals)] for row in counts]
+    W,H=2400,1260
+    axes=(ROOT/'axes.bin').read_bytes()
+    pixels=bytearray(zlib.decompress(axes))
+    assert len(pixels)==W*H*3
+    def bar(x,y,w,h,color):
+        stripe=bytes.fromhex(color)*w
+        for j in range(y,y+h):
+            start=(W*j+x)*3
+            pixels[start:start+len(stripe)]=stripe
+    for i,row in enumerate(counts):
+        for j,n in enumerate(row):
+            bar([720,1580][j],[342,514,686,1100][i],round(720*n/totals[j]),36,('244D72','00776B')[j])
+    def chunk(name,data):
+        return struct.pack('>I',len(data))+name+data+struct.pack('>I',zlib.crc32(name+data))
+    raw=b''.join(b'\x00'+pixels[y*W*3:(y+1)*W*3] for y in range(H))
+    png=b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',W,H,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(raw,6))+chunk(b'IEND',b'')
+    return png,hashlib.sha256(pixels).hexdigest(),labels
+
+def paper(primary,extended):
+    """Populate the typeset layout only after verifying calculations and artwork."""
+    import base64,io,re
+    def sha(data): return hashlib.sha256(data).hexdigest()
+    manifest=json.loads((ROOT/'paper.json').read_text(encoding='utf-8'))
+    layout=(ROOT/'layout.zip').read_bytes()
+    assert sha(layout)==manifest['layout']
+    with zipfile.ZipFile(io.BytesIO(layout)) as template:
+        parts={k:template.read(k) for k in template.namelist()}
+    xml=parts['word/document.xml'].decode()
+    evidence={}
+    panels={}
+    cells=0
+    for i,(spec,values) in enumerate(zip(manifest['tables'],printed_rows(primary,extended),strict=True),1):
+        rows=[spec['headers']]+[[label,*map(str,row)] for label,row in zip(spec['labels'],values,strict=True)]
+        digest=sha(json.dumps(rows,ensure_ascii=False).encode())
+        assert digest==spec['sha256'],f'Table {i} differs from the manuscript'
+        evidence[f'Table {i}']=digest
+        body=''
+        with open(f'Paper_Table_{i}.csv','w',encoding='utf-8-sig',newline='') as stream:
+            csv.writer(stream).writerows(rows)
+        for j,row in enumerate(rows):
+            body+='<tr>'
+            for k,cell in enumerate(row):
+                key=f'@{i}_{j}_{k}@'
+                assert xml.count(key)==1
+                xml=xml.replace(key,esc(cell))
+                tag='th' if not j or not k else 'td'
+                body+=f'<{tag}>{esc(cell)}</{tag}>'
+                cells+=1
+            body+='</tr>'
+        panels[f'Table {i}']=(spec,'<div class="scroll"><table>'+body+'</table></div>')
+    assert not re.search(r'@\d+_\d+_\d+@',xml)
+    parts['word/document.xml']=xml.encode()
+    for i,spec in enumerate(manifest['figures'],1):
+        name=f'Figure{i}.png'
+        data=(ROOT/name).read_bytes()
+        assert sha(data)==spec['sha256'],f'Figure {i} artwork changed'
+        if i>1:
+            # Compare all data marks and labels, allowing tiny platform differences in trig.
+            drawing=Path({2:'Fig1_Purpose.svg',3:'Network.svg',4:'Fig4_Voice.svg'}[i]).read_text(encoding='utf-8')
+            normalized=re.sub(r'-?\d+\.\d+(?:e[+-]?\d+)?',lambda m:f'{float(m[0]):.5f}',drawing)
+            assert sha(normalized.encode())==spec['drawing'],f'Figure {i} drawing changed'
+            evidence[f'Figure {i} drawing']=spec['drawing']
+            if i!=3:
+                drawing=drawing.replace('viewBox="0 0 1050 451"', 'viewBox="0 66 1050 385"').replace('height="451"','height="385"')
+            Path(f'Paper_Figure_{i}.svg').write_text(drawing,encoding='utf-8')
+        evidence[f'Figure {i}']=sha(data)
+        parts['word/media/'+name]=data
+        Path('Paper_'+name).write_bytes(data)
+        src=base64.b64encode(data).decode()
+        panels[f'Figure {i}']=(spec,f'<img alt="{esc(spec["title"])}" src="data:image/png;base64,{src}">')
+    with zipfile.ZipFile('Figures_and_Tables.docx','w') as out:
+        for name,data in parts.items():
+            out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
+    html='''<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Whose Hope? | Figures and tables</title>
+    <style>body{margin:auto;max-width:950px;padding:4%;font:17px/1.55 Georgia,serif;color:#163444}h1,h2{line-height:1.15}section{margin:3em 0;break-inside:avoid}img{width:100%}table{border-collapse:collapse;width:100%;font:15px/1.4 system-ui}td,th{padding:9px;border:1px solid #beccd5;text-align:center}th{background:#edf3f7}tr>:first-child{text-align:left}tr:nth-child(even){background:#f6f9fa}.scroll{overflow:auto}b{color:#00685f}</style><h1>Whose Hope?</h1>'''
+    html+=f'<p>Verified four figures and {cells} table cells, including labels and headings. Scroll for all ten exhibits.</p>'
+    for key in ('Figure 1','Table 1','Table 2','Figure 2','Table 3','Figure 3','Table 4','Table 5','Figure 4','Table 6'):
+        spec,body=panels[key]
+        html+=f'<section><b>{key}</b><h2>{esc(spec["title"])}</h2>{body}<p>{esc(spec["note"])}</p></section>'
+    # Preserve the network edition while making the two-column comparison the default.
+    import zlib
+    Path('Figures_and_Tables.docx').replace('Network_edition.docx')
+    Path('Paper_Figure3.png').replace('Network_edition.png')
+    Path('Paper_Figure_3.svg').replace('Network_edition.svg')
+    alt=manifest['comparison']
+    assert sha((ROOT/'axes.bin').read_bytes())==alt['axes']
+    image,pixels,labels=comparison(primary)
+    assert pixels==alt['pixels']
+    evidence['Figure 3 comparison RGB']=pixels
+    Path('Paper_Figure3.png').write_bytes(image)
+    parts['word/media/Figure3.png']=image
+    compare_xml=zlib.decompress(base64.b64decode(alt['layout'])).decode()
+    # Both editions share the calculated table cells.
+    def tables(text):
+        return re.findall(r'<w:tbl>.*?</w:tbl>',text,re.S)
+    filled=iter(tables(xml))
+    assert len(tables(compare_xml))==len(tables(xml))==6
+    compare_xml=re.sub(r'<w:tbl>.*?</w:tbl>',lambda _:next(filled),compare_xml,flags=re.S)
+    assert not re.search(r'@\d+_\d+_\d+@',compare_xml)
+    parts['word/document.xml']=compare_xml.encode()
+    with zipfile.ZipFile('Figures_and_Tables.docx','w') as out:
+        for name,data in parts.items():
+            out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
+    orig,old=panels['Figure 3']
+    updated='<img alt="'+esc(alt['title'])+'" src="data:image/png;base64,'+base64.b64encode(image).decode()+'">'
+    html=html.replace(old,updated).replace(esc(orig['title']),esc(alt['title'])).replace(esc(orig['note']),esc(alt['note']))
+    Path('Figures_and_Tables.html').write_text(html+'</html>',encoding='utf-8')
+    Path('paper_checks.json').write_text(json.dumps(dict(cells=cells,verified=evidence),indent=2))
+
 def main():
     previous=Path.cwd()
     with tempfile.TemporaryDirectory() as temp:
@@ -341,6 +492,7 @@ def main():
             hashes={f.name:hashlib.sha256(f.read_bytes().replace(b'\r\n',b'\n')).hexdigest() for f in sorted(Path('.').glob('*.csv'))}
             expected=json.loads((ROOT/'checks.json').read_text())
             if hashes!=expected:raise ValueError('Check failed: '+str([k for k in hashes.keys()|expected.keys() if hashes.get(k)!=expected.get(k)]))
+            paper(primary,extended)
             Path('verified.json').write_text(json.dumps(hashes,indent=2))
             target=ROOT/'results';target.mkdir(exist_ok=True)
             with zipfile.ZipFile(ROOT/'Hope-results.zip','w',compression=zipfile.ZIP_DEFLATED) as z:
@@ -348,5 +500,5 @@ def main():
                     info=zipfile.ZipInfo(f.name);info.compress_type=zipfile.ZIP_DEFLATED
                     z.writestr(info,f.read_bytes());(target/f.name).write_bytes(f.read_bytes())
         finally:os.chdir(previous)
-    print('Verified',len(hashes),'tables. Open results/Hope_Final_Findings.html or Hope-results.zip')
+    print('Verified',len(hashes),'analysis CSVs, 4 figures and 6 tables. Open results/Figures_and_Tables.docx or Hope-results.zip')
 if __name__=='__main__':main()
