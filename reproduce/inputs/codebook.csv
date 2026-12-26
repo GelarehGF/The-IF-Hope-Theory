@@ -74,3 +74,26 @@ burden_application,Participation,"Include performed or explicitly expected contr
 burden_application,Actors,Assign obligations by function. Investors and developers can be on the same side. Do not transfer obligations from another route or the wider system.
 burden_application,Evidence,Only refers to documented responsibility. Silence does not prove absence of cost. Preserve contrary evidence and record disagreements.
 burden_application,Relief,Assess relief separately from burden. Do not infer a reduction from action alone. V13 retains the existing six relief definitions.
+relationship,Goal_to_Pathway,Speaker identifies a goal served by a route. Purpose does not establish temporal causality.
+relationship,Agency_to_Pathway,Resolve informs route selection or implementation. Intent alone does not suffice.
+relationship,Pathway_to_Agency,The route changes determination. Mere persistence after a setback is insufficient.
+relationship,Adversity_to_Pathway,A constraint leads to adoption or adaptation. A pre-existing practice can buffer a later shock without being caused by it.
+relationship,Adversity_to_Emotion,An obstacle prompts an emotional response. Record who experiences it.
+relationship,Emotion_to_Agency,An emotion changes determination. Mere proximity does not establish direction.
+relationship,Emotion_to_Pathway,"An emotional experience informs route choice or adjustment, possibly by another actor."
+relationship,Outcome_to_Emotion,"A reported result evokes emotion. Separate completed results from trials, offers and process reactions."
+relationship_evidence,Explicit,"A direct narrative attribution. A solid link indicates reported direction, not proven causation."
+relationship_evidence,Contextual,Interpreted from linked passages. Report separately with a dotted line.
+relationship_evidence,Insufficient,"Direction cannot be established. Grey marks unassessed links or a lack of evidence, not absence of an effect."
+relationship_evidence,Contrary,"Evidence conflicts with the direction or timing, as in F582."
+emotion_v2,D,"Response to an obstacle, route, result or other relevant event only."
+emotion_v2,U,Emotion influenced action or route only.
+emotion_v2,B,Both directions occur within a pathway. Neither identical actors nor a closed feedback loop are implied.
+emotion_v2,L,Emotion linked but direction unclear.
+emotion_v2,N,No established link in this coding layer.
+agency,Clear,A documented commitment to pursue the goal by an identifiable actor. F226 is attributed to the founder as provider.
+coding,core,Preserve prior classifications and apply the six response and one agency rulings.
+coding,context,Add seven contextual influences for a separate analysis. Never overwrite core.
+coding,eight_links,Independent relationship-specific rereading. Not a recode of the broad D/U flags. Count each ID once per relationship.
+actor,attribution,"Separate goal framing, route choice, determination, experiencer and beneficiary. Cross-actor evidence does not prove a within-person loop."
+cohort,105 / 114,Nested samples from 57 interviews. The 9 further cases are analyst assessments for sensitivity only. Prior agreement statistics are not validation for new labels.

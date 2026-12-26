@@ -1,7 +1,11 @@
-# Whose Hope? Reproduction package
+# Whose Hope?
 
-Open the published analysis page and select **Run analysis**. For a downloaded copy use the self-contained reviewer page or run `python3 run.py` inside [reproduce](reproduce/). Python 3.10+ needs no extra packages. The browser uses a pinned Pyodide runtime.
+## Reproduce the final manuscript exhibits
 
-The **Download Word file** button returns five figures and six editable tables in manuscript order. Figure 3 maps actor roles and agency. Figure 4 compares provider-shaped and self-directed pathways. The ZIP includes the network weights, checks, data tables and the extended report. [How the figures and tables are verified](reproduce/README.md)
+Open the repository’s published Pages site and select **Run analysis**. The Word download contains five figures and six tables in article order. The results ZIP also contains the three research questions, agreement calculations, adjudications, sensitivity checks and directional evidence.
 
-The analysis covers 105 primary pathways across 57 interviews and a nested 114-pathway sensitivity cohort. Only coded inputs are included. Use the detached reviewer package for blind review. Repository ownership and commit history are public.
+For a downloaded copy, open **reproduce/index.html** in a browser and click **Run analysis**. Only the pinned Python runtime requires a connection. For a fully offline run, use Python 3.10 or newer with `python3 reproduce/run.py`. No additional libraries are needed.
+
+[Analysis and verification details](reproduce/README.md)
+
+The input is the reviewed, coded register. No transcripts, quoted interview passages, manuscript body, private review notes or contributor details are distributed. Public repository ownership and history are visible. For blind review distribute only the detached reproduction package.

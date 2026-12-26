@@ -1,0 +1,115 @@
+ID,ep,Goal_to_Pathway,Agency_to_Pathway,Pathway_to_Agency,Adversity_to_Pathway,Adversity_to_Emotion,Emotion_to_Agency,Emotion_to_Pathway,Outcome_to_Emotion,basis
+H001,SRC155,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H003,SRC155,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Primary screen
+H012,SRC155,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H013,SRC155,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H027,SRC139,Contextual,Contextual,Insufficient,Explicit,Explicit,Contextual,Contextual,Insufficient,Primary screen
+H028,SRC139,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H031,SRC114,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H035,SRC082,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H038,SRC082,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H043,SRC071,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H050,SRC111,Explicit,Insufficient,Insufficient,Explicit,Contextual,Insufficient,Explicit,Insufficient,Primary screen
+H052,SRC111,Explicit,Insufficient,Insufficient,Explicit,Contextual,Insufficient,Explicit,Insufficient,Primary screen
+H053,SRC111,Explicit,Contextual,Insufficient,Explicit,Explicit,Insufficient,Contextual,Explicit,Primary screen
+H057,SRC153,Contextual,Insufficient,Insufficient,Explicit,Explicit,Insufficient,Insufficient,Insufficient,Primary screen
+H065,SRC113,Explicit,Insufficient,Insufficient,Explicit,Explicit,Insufficient,Contextual,Insufficient,Primary screen
+H068,SRC089,Explicit,Explicit,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H069,SRC089,Explicit,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H072,SRC097,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H073,SRC097,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H074,SRC097,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H078,SRC092,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H089,SRC027,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H092,SRC027,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H096,SRC023,Explicit,Insufficient,Insufficient,Explicit,Explicit,Insufficient,Contextual,Insufficient,Primary screen
+H098,SRC023,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H099,SRC050,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H103,SRC050,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H106,SRC022,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H109,SRC053,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Contextual,Primary screen
+H118,SRC120,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H119,SRC125,Explicit,Explicit,Insufficient,Explicit,Explicit,Contextual,Contextual,Insufficient,Primary screen
+H124,SRC083,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H129,SRC062,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H135,SRC154,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H136,SRC154,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H137,SRC154,Contextual,Insufficient,Insufficient,Explicit,Explicit,Insufficient,Explicit,Insufficient,Primary screen
+H142,SRC154,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H146,SRC154,Explicit,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H148,SRC154,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H149,SRC154,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H150,SRC154,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F161,SRC008,Explicit,Contextual,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F162,SRC008,Explicit,Contextual,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F187,SRC012,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F189,SRC013,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F197,SRC015,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F198,SRC015,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F202,SRC016,Contextual,Contextual,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F207,SRC017,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F213,SRC018,Explicit,Insufficient,Insufficient,Contextual,Contextual,Insufficient,Insufficient,Insufficient,Primary screen
+F214,SRC018,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F215,SRC018,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F223,SRC021,Explicit,Explicit,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F225,SRC021,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F226,SRC021,Explicit,Explicit,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F239,SRC026,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F242,SRC026,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F245,SRC029,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Explicit,Primary screen
+F246,SRC029,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F247,SRC029,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F248,SRC029,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F272,SRC035,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F273,SRC035,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F279,SRC036,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F287,SRC040,Contextual,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F288,SRC040,Explicit,Contextual,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Contextual,Primary screen
+F289,SRC040,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F290,SRC040,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F291,SRC040,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F326,SRC047,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Contextual,Primary screen
+F327,SRC047,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F328,SRC048,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F342,SRC052,Explicit,Insufficient,Insufficient,Explicit,Contextual,Insufficient,Insufficient,Insufficient,Primary screen
+F351,SRC055,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F356,SRC057,Explicit,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F357,SRC057,Contextual,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F358,SRC057,Contextual,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F364,SRC060,Explicit,Insufficient,Insufficient,Contextual,Contextual,Insufficient,Insufficient,Insufficient,Primary screen
+F381,SRC068,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F382,SRC068,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F383,SRC068,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F416,SRC076,Contextual,Insufficient,Insufficient,Contextual,Explicit,Insufficient,Insufficient,Contextual,Primary screen
+F417,SRC077,Explicit,Contextual,Insufficient,Explicit,Contextual,Insufficient,Insufficient,Insufficient,Primary screen
+F418,SRC077,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F419,SRC077,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F452,SRC085,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F453,SRC085,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F468,SRC094,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F469,SRC094,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F482,SRC104,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F488,SRC105,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F501,SRC115,Explicit,Insufficient,Insufficient,Explicit,Explicit,Insufficient,Insufficient,Insufficient,Primary screen
+F503,SRC116,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F510,SRC119,Explicit,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F511,SRC121,Explicit,Insufficient,Insufficient,Explicit,Explicit,Insufficient,Insufficient,Insufficient,Primary screen
+F518,SRC123,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F520,SRC123,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F523,SRC127,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F549,SRC138,Explicit,Insufficient,Insufficient,Contextual,Contextual,Insufficient,Contextual,Insufficient,Primary screen
+F552,SRC138,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Primary screen
+F553,SRC138,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Contextual,Insufficient,Primary screen
+F554,SRC138,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F559,SRC142,Contextual,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F565,SRC149,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+F582,SRC156,Insufficient,Insufficient,Insufficient,Contrary,Insufficient,Insufficient,Insufficient,Insufficient,Primary screen
+H037,SRC082,Explicit,Insufficient,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H039,SRC082,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H125,SRC083,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H138,SRC154,Explicit,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H139,SRC154,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H140,SRC154,Explicit,Contextual,Insufficient,Contextual,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H141,SRC154,Explicit,Contextual,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H143,SRC154,Explicit,Insufficient,Insufficient,Explicit,Insufficient,Insufficient,Insufficient,Insufficient,"Sensitivity extension, analyst assessment"
+H144,SRC154,Explicit,Insufficient,Insufficient,Explicit,Contextual,Insufficient,Explicit,Insufficient,"Sensitivity extension, analyst assessment"

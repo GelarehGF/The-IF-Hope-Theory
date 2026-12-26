@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Whose Hope? | Reproduce the analysis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#163444;font:17px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:6vh 5%}header{border-top:5px solid #147369;padding-top:22px;letter-spacing:.11em;font-size:13px;font-weight:700}h1{font:normal clamp(42px,7vw,78px)/1 Georgia;margin:35px 0 16px}h2{font:normal 30px Georgia;margin:0 0 12px}p{max-width:730px}section{border:1px solid #cbd7d6;background:white;padding:24px;margin:24px 0;border-radius:10px}button,a{font:inherit;color:#056258}button{border:0;border-radius:6px;color:white;background:#08675e;font-weight:650;padding:13px 24px;cursor:pointer}button:disabled{opacity:.7}small,summary{display:block;font-size:15px;color:#455f6b;margin-top:16px}summary{cursor:pointer;text-decoration:underline}#state{font-weight:600}iframe{width:100%;height:82vh;border:1px solid #cbd7d6;background:white}#links a{margin-right:16px;display:inline-block;padding-block:7px;font-weight:bold}
+</style>
+<main><header>HOPE THEORY &nbsp; / &nbsp; REPRODUCIBLE RESEARCH</header>
+<h1>Whose Hope?</h1>
+<p>Rebuild the findings on entrepreneurial pathways under adversity from reviewed, coded records. The primary analysis covers 105 pathways across 57 interviews. The sensitivity analysis includes nine additional pathways.</p>
+<section><h2>Run the complete analysis</h2>
+<p>Calculate all three research questions, reproduce five figures and six manuscript tables, and check Gwet’s AC1 against the original paired decisions.</p>
+<button id="start">Run analysis</button>
+<p id="state" aria-live="polite">Ready to build and verify all eleven exhibits.</p>
+<div id="links" hidden><a id="word" download="Figures_and_Tables.docx">Download Word file</a><a id="archive" download="Hope-results.zip">Download results (.zip)</a></div>
+<small>Runs in this tab. Loading Python requires an internet connection. No account, uploads or software installation required.</small>
+<details><summary>What does Python reproduce?</summary><p>Python checks the coded pathway register, calculates agreement, applies adjudications and compares both cohorts. It builds six tables and three editable charts from these results. The two conceptual figures use editable Word shapes. The study examines reported experiences and does not measure levels of hope.</p></details></section>
+<section id="verified" hidden><h2>Verified manuscript exhibits</h2><div id="manifest"></div><p>Download the Word file for the complete figures, tables and notes. The ZIP also includes the underlying analyses and checks.</p></section></main>
+<script>
+const embedded=BUNDLE_HERE;
+const $=s=>document.querySelector(s), statusBox=$('#state'), button=$('#start');
+const base="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/";
+let runtime;
+async function init(){
+ if(!window.loadPyodide) await new Promise((ok,fail)=>{const s=document.createElement('script');s.src=base+'pyodide.js';s.onload=ok;s.onerror=()=>fail(Error('Python runtime unavailable. Check your connection or run the offline Python script.'));document.head.append(s)});
+ return await loadPyodide({indexURL:base});
+}
+button.onclick=async()=>{
+ button.disabled=true;$('#links').hidden=$('#verified').hidden=true;statusBox.textContent='Loading Python…';
+ try{
+ runtime=runtime||await init();
+ const fs=runtime.FS;fs.mkdirTree('/hope/inputs');
+ for(const [name,data] of Object.entries(embedded)) fs.writeFile('/hope/'+name,Uint8Array.from(atob(data),ch=>ch.charCodeAt(0)));
+ statusBox.textContent='Recalculating the results and verifying the Word file…';
+ await new Promise(ok=>setTimeout(ok,40));
+ await runtime.runPythonAsync("import runpy\n_ = runpy.run_path('/hope/run.py',run_name='__main__')");
+ const results='/hope/results/';
+ for(const [id,path,type] of [['word',results+'Figures_and_Tables.docx','application/vnd.openxmlformats-officedocument.wordprocessingml.document'],['archive','/hope/Hope-results.zip','application/zip']]){
+ const a=$('#'+id);if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(new Blob([fs.readFile(path)],{type}));
+ }
+ const meta=JSON.parse(fs.readFile('/hope/paper.json',{encoding:'utf8'}));
+ $('#manifest').replaceChildren();
+ for(const [label,title] of meta.order){const p=document.createElement('p');p.textContent=label+'  ·  '+title;$('#manifest').append(p)}
+ $('#links').hidden=$('#verified').hidden=false;statusBox.textContent='Verified 5 figures and 6 tables against the final manuscript.';button.textContent='Run again';
+ }catch(err){console.error(err);statusBox.textContent='Run incomplete. '+String(err.message||err).slice(0,225);runtime=null}
+ finally{button.disabled=false}
+};
+</script></html>

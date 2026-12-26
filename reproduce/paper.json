@@ -1,6 +1,71 @@
 {
+  "order": [
+    [
+      "Figure 1",
+      "Who Shapes a Pathway and Who Reports Progress?",
+      "Note. The diagrams illustrate possible reporting positions. Participants can challenge terms, and a single speaker can occupy different roles across pathways."
+    ],
+    [
+      "Table 1",
+      "Independent Review of Computational Proposals Before Adjudication",
+      "Note. Each pair represents one field on one record. AC1 assesses the two reviewers\u2019 decisions about the proposal. Several fields can refer to the same pathway. The two supplementary rows concern revised codes."
+    ],
+    [
+      "Table 2",
+      "Valued Futures and Role Arrangements Across the Two Cohorts",
+      "Note. The first three rows classify purpose. The remaining six classify roles. Each set sums to 105 primary or 114 sensitivity pathways. Rounding affects totals."
+    ],
+    [
+      "Figure 2",
+      "Pathway Purposes in the Primary and Sensitivity Cohorts",
+      "Note. The first three categories are mutually exclusive. The last two rows include every pathway that opened a new possibility, calculated within each role group."
+    ],
+    [
+      "Table 3",
+      "Burden and Relief by Goal and Route Arrangement",
+      "Note. The columns refer to who shaped the route. The first three rows classify burden and the next six classify relief. The final row counts distinct pathways."
+    ],
+    [
+      "Figure 3",
+      "Burden and Delivered Relief in Provider-Shaped and Self-Directed Pathways",
+      "Note. Bars show percentages within each group. Counts appear in parentheses. The first three rows classify burden. Delivered relief is a separate measure. Table 3 includes the other 18 pathways."
+    ],
+    [
+      "Table 4",
+      "How Far the Accounts Trace Entry Under 94 Conditions",
+      "Note. The unit is an explicit condition in the wider register. A process indicator cannot establish that a particular person entered."
+    ],
+    [
+      "Table 5",
+      "Narrated Outcomes by Action and Reporting Position",
+      "Note. Expected denotes an anticipated benefit. Access includes participation. Result denotes a specific reported consequence. Shortfall includes trade-offs. All cells count pathways."
+    ],
+    [
+      "Figure 4",
+      "Reported Consequences by Speaking Position and Evidence of Agency and Emotion",
+      "Note. The first three percentages use the number of accounts in each reporting position. Clear agency and linked emotion use all 105 primary or 114 sensitivity pathways."
+    ],
+    [
+      "Table 6",
+      "Sensitivity to Inclusion of Nine Program-Linked Pathways",
+      "Note. The primary denominator is 105. The sensitivity denominator is 114. The purpose rows overlap. Both cohorts represent the same 57 interviews."
+    ],
+    [
+      "Figure 5",
+      "Whose Hope? An Organizational Framework for Understanding the Pursuit of Valued Futures",
+      "Note. The upper panel interprets Snyder (2002). The lower panel identifies questions for organizational analysis. Arrows indicate theoretical relationships and the order of inquiry. The study did not measure individual hope."
+    ]
+  ],
   "tables": [
     {
+      "headers": [
+        "Field",
+        "Pairs",
+        "Both approve",
+        "Differ",
+        "Both reject",
+        "AC1"
+      ],
       "labels": [
         "RQ1  Purpose",
         "RQ2  Roles",
@@ -15,20 +80,14 @@
         "RQ3  Emotion direction",
         "Supplementary burden",
         "Supplementary relief"
-      ],
-      "headers": [
-        "Field",
-        "Pairs",
-        "Both approve",
-        "Differ",
-        "Both reject",
-        "AC1"
-      ],
-      "sha256": "90be0a2db932fbc4596111362f706503a3885b5180cca836a478056e79f571aa",
-      "title": "Independent Review of Computational Proposals Before Adjudication",
-      "note": "Note. Each pair represents one field on one record. AC1 assesses the two reviewers’ decisions about the proposal. Several fields can refer to the same pathway. The two supplementary rows concern revised codes."
+      ]
     },
     {
+      "headers": [
+        "Category",
+        "Primary, n (%)",
+        "Sensitivity, n (%)"
+      ],
       "labels": [
         "Preservation or restoration only",
         "New possibility only",
@@ -39,17 +98,19 @@
         "Shared choice",
         "Divided roles",
         "Choice unresolved"
-      ],
-      "headers": [
-        "Category",
-        "Primary, n (%)",
-        "Sensitivity, n (%)"
-      ],
-      "sha256": "17d342af565a7613583c5fa96901961b73fe198475a8d5ba8afada2e31190e3a",
-      "title": "Valued Futures and Role Arrangements Across the Two Cohorts",
-      "note": "Note. The first three rows classify purpose. The remaining six classify roles. Each set sums to 105 primary or 114 sensitivity pathways. Rounding affects totals."
+      ]
     },
     {
+      "headers": [
+        "Category",
+        "Provider",
+        "Self",
+        "Affected",
+        "Shared",
+        "Divided",
+        "Unresolved",
+        "Total"
+      ],
       "labels": [
         "Provider or partner only",
         "Beneficiary only",
@@ -61,47 +122,23 @@
         "Burden persisted",
         "Insufficient evidence",
         "Pathways"
-      ],
-      "headers": [
-        "Category",
-        "Provider",
-        "Self",
-        "Affected",
-        "Shared",
-        "Divided",
-        "Unresolved",
-        "Total"
-      ],
-      "sha256": "b48c0098c36634a761ea754559a6126280faaac2853e66ef075c0ea289ca5a66",
-      "title": "Burden and Relief by Goal and Route Arrangement",
-      "note": "Note. The columns refer to who shaped the route. The first three rows classify burden and the next six classify relief. The final row counts distinct pathways."
+      ]
     },
     {
+      "headers": [
+        "Evidence of progression",
+        "Conditions",
+        "%"
+      ],
       "labels": [
         "Focal entry or use reported",
         "Aggregate or process proxy",
         "Proposed or illustrative access",
         "Focal access untraced",
         "Progression under this restriction untraced"
-      ],
-      "headers": [
-        "Evidence of progression",
-        "Conditions",
-        "%"
-      ],
-      "sha256": "c6b76b9e4185e368daeb3a40e6c1246000ecad23a326715686406273463e985e",
-      "title": "How Far the Accounts Trace Entry Under 94 Conditions",
-      "note": "Note. The unit is an explicit condition in the wider register. A process indicator cannot establish that a particular person entered."
+      ]
     },
     {
-      "labels": [
-        "First person",
-        "Group member",
-        "Relayed action",
-        "Participation expected",
-        "Action unestablished",
-        "Total"
-      ],
       "headers": [
         "Position",
         "Expected",
@@ -111,11 +148,21 @@
         "Unclear",
         "Total"
       ],
-      "sha256": "94d385787b579da2fc6894a97d70f8e563c5cf52ea41e9b6067747504100be09",
-      "title": "Narrated Outcomes by Action and Reporting Position",
-      "note": "Note. Expected denotes an anticipated benefit. Access includes participation. Result denotes a specific reported consequence. Shortfall includes trade-offs. All cells count pathways."
+      "labels": [
+        "First person",
+        "Group member",
+        "Relayed action",
+        "Participation expected",
+        "Action unestablished",
+        "Total"
+      ]
     },
     {
+      "headers": [
+        "Category",
+        "Primary, n (%)",
+        "Sensitivity, n (%)"
+      ],
       "labels": [
         "Any new possibility",
         "Any preservation or restoration",
@@ -123,48 +170,7 @@
         "Clear agency",
         "Specific consequence",
         "Linked emotion"
-      ],
-      "headers": [
-        "Category",
-        "Primary, n (%)",
-        "Sensitivity, n (%)"
-      ],
-      "sha256": "7d18b738dd442882f925185519ee701c9db82aee82aa5de4ddab3e5a63047d5c",
-      "title": "Sensitivity to Inclusion of Nine Program-Linked Pathways",
-      "note": "Note. The primary denominator is 105. The sensitivity denominator is 114. The purpose rows overlap. Both cohorts represent the same 57 interviews."
+      ]
     }
-  ],
-  "figures": [
-    {
-      "title": "Who Shapes a Pathway and Who Reports Progress?",
-      "note": "Note. The two arrangements illustrate how authority can persist even as access expands. Roles can overlap, and affected actors may negotiate the terms of entry.",
-      "sha256": "77d3cd3f3a7937525c243879ba8f7df95528b81ea48dc0a0c47eb4db8195750b"
-    },
-    {
-      "title": "Pathway Purposes in the Primary and Sensitivity Cohorts",
-      "note": "Note. The first three categories are mutually exclusive. The last two rows include every pathway that opened a new possibility, calculated within each role group.",
-      "sha256": "e81f3fd12f33e1b5e2ce50067ae214f9f0159ae942323f632c02e65b92cbacb3",
-      "drawing": "ecd495580fc70d72bc5322b9baebc578d92fd0cd26582c64e9bfdc5dcc28c74a"
-    },
-    {
-      "title": "Goals, Pathways, and Agency Across Actor Roles",
-      "note": "Note. Dark circles count pathways by role arrangement. Orange links identify whose determination was documented in 22 pathways. Read the orange counts separately. Four pathways lack a known chooser and are omitted from the dark counts. One of those four contributes to the affected actor’s agency count.",
-      "sha256": "a1567206259f8cce0e0e2f39e7b0e8dc90dd2af73b65f0fa6508466b3a73aa3f",
-      "weights": "0997c48700cfbbfe15aa97f8a0c5434f7a55ace41776b5f553c4ef6eba569e44"
-    },
-    {
-      "title": "Burden and Delivered Relief in Provider-Shaped and Self-Directed Pathways",
-      "note": "Note. Bars show percentages within each column. Counts appear in parentheses. The first three rows divide pathways by who carried the burden. The last row records a separate outcome. Table 3 includes the other 18 pathways.",
-      "sha256": "a972b6356f0578aef57f94c6f96c7339895ecc6b915c1b350f732b9e3b95a3fa",
-      "axes": "73ccc3b798f097cfd75bd239fb4669637efed08d2cd1a2d305daf9a89deb54bf",
-      "pixels": "863c51fcd6354f087e7097c511e57ca59d9b323bec02a75d0e12adf0adb99dfb"
-    },
-    {
-      "title": "Reported Consequences by Speaking Position and Evidence of Agency and Emotion",
-      "note": "Note. The first three percentages use the number of accounts in each reporting position. Clear agency and linked emotion use all 105 primary or 114 sensitivity pathways.",
-      "sha256": "4f49720547be61084b6fc7264965c29326c599e5ff8378a8af3f1853bcb28602",
-      "drawing": "6d5ddd26733192bdce3ec04b1adf6debd255a54bc8e3ca657475f63eeca84b84"
-    }
-  ],
-  "layout": "d2e089ab8c534a305954137378edfa753e471102b43de00d5adea9f3c0583bbe"
+  ]
 }

@@ -1,0 +1,13 @@
+ID,response,context_only,agency_holder,voice,timing_exception
+H027,1,1,,self_report,0
+H053,0,1,,,0
+H065,1,1,,self_report,0
+H119,1,1,,self_report,0
+F226,0,0,P,,0
+F245,1,0,,,0
+F416,1,0,,,0
+F501,1,0,,relayed,0
+F549,0,1,,,0
+F552,0,1,,,0
+F553,0,1,,,0
+F582,0,0,,,1

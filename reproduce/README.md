@@ -1,28 +1,23 @@
-# Whose Hope? Reproducible analysis
+# Reproducing the manuscript exhibits
 
-Open **index.html** in the reviewer bundle and select **Run analysis**. A modern browser and an internet connection for the pinned Python runtime (Pyodide 0.27.7 via jsDelivr) are sufficient. The published web version loads the sibling files over HTTP. Opening the lightweight web version from a file path may block those requests. The reviewer bundle includes the inputs in the page itself.
+Open index.html and select **Run analysis**. The page bundles the same script and coded inputs provided here. It fetches Pyodide 0.27.7 from jsDelivr and runs Python locally in the tab. It neither requests nor uploads any interviews. For offline reproduction with Python 3.10 or newer, run `python3 run.py` in this folder. Outputs are written beside the script.
 
-For offline execution with Python 3.10 or newer, run `python3 run.py` (Windows accepts `py run.py`). No package installation, IDE, login or API key is required. The script rewrites its generated files in results/ and Hope-results.zip. The input CSVs are never edited. No data are submitted to an inference service.
+## What is calculated
 
-## What is being reproduced
+The 583 source records map to 576 distinct pathways after seven pair consolidations. The script checks this mapping, calculates Gwet’s AC1 from paired proposal decisions and applies six burden adjudications, five of which change a code. The main cohort has 105 pathways across 57 interviews. The sensitivity cohort adds nine programme-linked pathways. The two cohorts overlap.
 
-The unit is a goal-linked pathway. Public files use study IDs and categorical decisions. Transcripts, private notes, source names, direct quotations, identity keys and original reviewer sheets are excluded. The program starts from saved qualitative coding. It does not infer motives, adjudicate disagreements anew, or regenerate transcript embeddings.
+Use results/core for the final analyses. The prior and context subfolders show the earlier and broader coding specifications. Results include eight directional comparisons, the 94-condition register, the overlap of reported relief and consequences, and checks giving each interview equal weight. The four arrangements are descriptive groupings. One split choice and four unclear choices fall outside them. An absent link does not imply absent resolve.
 
-* episodes.csv maps 148 reviewed human transcript versions to 130 interview units. The excluded nonhuman edition is absent. Episode profiles count pathways against the source code used in the register.
-* lineage.csv maps 583 eligible records to 576 retained pathways. Seven links identify components combined during contextual review. reviewed.csv contains the resulting pre-supplementary codes. strict105 and inclusive114 are nested eligibility decisions, not two disjoint samples.
-* reviews.csv stores independent binary judgments (1 approve, 0 reject) before adjudication. Each field has its own denominator. The supplementary 30 pathways are purposive. AC1 uses chance agreement 2p(1-p), with p the pooled approval frequency. Unanimous approval cannot establish detection of errors.
-* adjudication.csv contains the six burden rulings. Five change the coded side. Relief status is unchanged. recipient_groups.csv is an exploratory interpretation of the 18 delivered pathways, not a separately validated classification.
-* conditions.csv is a separate register of 94 conditions. These are conditions, not pathways.
+## Word output
 
-## Outputs and interpretation
+The primary deliverable is results/Figures_and_Tables.docx. Each exhibit starts on a fresh page. The layout package stores editable Word geometry, labels, formatting and workbook structure with placeholders for quantities. It contains no screenshots or completed data charts. The two conceptual illustrations are authored diagrams, not statistical estimates. Word pagination can vary with software and fonts.
 
-Open Figures_and_Tables.docx for eleven exhibits in manuscript order, or Figures_and_Tables.html for the browser preview. Figure 3 links actors to goals, pathways and agency. Figure 4 compares the two largest groups (54 and 33). Table 3 includes all 105 pathways.
+* Figure 1 compares provider-shaped and self-directed accounts with native Word shapes.
+* Figure 2 recomputes purposes and expansion shares. The final two categories use within-role denominators.
+* Figure 3 recomputes obligations and reported relief in provider-shaped and self-directed pathways. Parenthetical counts use the corresponding group.
+* Figure 4 recomputes consequences by reporting position and the full-cohort prevalence of agency and emotion.
+* Figure 5 restores the editable Hope framework and separates theory from organizational interpretation.
 
-* Python recomputes agreement, purposes and roles, burden and relief, entry conditions, outcomes and sensitivity. It verifies 29 intermediate CSVs against checks.json, then checks all 290 displayed cells, including row labels and headings, against the manuscript fingerprints in paper.json. Paper_Table_1.csv through Paper_Table_6.csv retain the printed precision. Manuscript_*.csv contain intermediate values.
-* Figure 1 is a fixed conceptual drawing. Python regenerates the purpose and reporting charts and the actor network as SVGs and verifies their chart instructions and 13 weighted actor links. For exact print fidelity Word uses the original verified PNGs for these figures. Figure 4 is drawn from the group counts onto fixed typeset axes (axes.bin contains compressed RGB labels). The complete image must match the reference pixels. The printed labels and layouts are edition-specific. A changed dataset requires new editorial checks.
-* layout.zip contains stripped Word styles and a layout with cell placeholders. paper.json contains labels, reference hashes, and the expected pixel digest. Neither contains the manuscript narrative. The report and extended CSVs retain their own diagnostic numbering. Use the Paper_ files for submission.
-* The network covers 101 resolved roles, with all 22 clear agency holders. Four uncertain choices remain in the tables. Recipient groups are exploratory.
+The six numbered CSVs at the top of the ZIP follow manuscript order. They cover review decisions, purpose and role, burden and relief, entry conditions, reported outcomes and cohort sensitivity. Internal analysis tables use their own numbering. The check file records hashes of the expected Word parts. The script verifies every part, including chart caches, embedded workbooks, shape text, table cells, captions and notes. It stops on mismatch. The package reproduces the analysis from reviewed codes. It cannot reconstruct interview interpretation or independently validate it.
 
-## Codes
-
-Purpose M = maintain or restore, X = new possibility, B = both. Roles distinguish provider-shaped, self-directed, affected actor reported by others, shared choice, divided roles and unresolved choice. Holder P = provider, S = self-directed, A = affected. Action F = first person, C = group member, R = relayed, P = expected participation, N = unestablished. Outcome O = expected benefit, A = access, R = specific consequence, M = shortfall, N = unclear. Emotion D = downstream, U = upstream, B = both, L = linked with uncertain direction, N = no established link. A question mark denotes an unclassified field outside the analysis. See inputs/codebook.csv for burden and relief definitions. NO_TRANSFER requires evidence of persistence.
+For a fresh copy of the one-click page after an authorized change, run `python3 build_page.py`. Do not include interview text or personal data in any input.
