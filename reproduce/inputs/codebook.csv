@@ -1,0 +1,76 @@
+field,code,meaning
+deduplicated_configuration,P,Pathway linked to this goal only
+deduplicated_configuration,A,Agency linked to this goal only
+deduplicated_configuration,B,Both pathway and agency linked to the same goal
+deduplicated_configuration,G,Neither link coded for this goal
+barrier_link_code,E,Consequential adversity linked to the goal and route
+barrier_link_code,C,Boundary constraint
+barrier_link_code,O,Routine constraint without linked consequential hardship
+barrier_link_code,P,Proposed or incompletely evidenced chain
+barrier_link_code,U,Unresolved barrier link
+judgement_code,D,Beneficiary input redirected others’ work
+judgement_code,J,Beneficiary influence and others’ work documented; redirection unresolved
+judgement_code,X,Partial trace
+judgement_code,N,Pairing unestablished in reviewed passages
+response_code,TERM,Beneficiary-specified revision to a standing condition implemented
+response_code,COMMITMENT,Beneficiary asked for the specific commitment subsequently undertaken
+response_code,ALTERNATIVE,Provider designed an alternative after a beneficiary request or objection
+response_code,SERVICE,"Provider offered a route after a stated need, with no prior route displaced in the account"
+response_code,OFFER,"Provider initiated an offer after a disclosure, with no request stated"
+response_code,DESIGN,Beneficiary requirement incorporated into a new design
+response_code,JOINT,"Enacted joint reallocation, initiating request untraced"
+response_code,ACCESS,"Access, acceptance or uptake, with no trace of changed terms"
+response_code,REDESIGN,"Provider-led or self-directed route, with no specific beneficiary input directing a provider response"
+response_code,FEEDBACK,"Feedback informed iteration, with no beneficiary-specified change traced"
+response_code,NEGOTIATION,"Negotiation or proposed terms, with no specific implemented change traced"
+response_code,UNTRACED,"Participation or consultation, with no distinct enacted response attributable"
+response_code,SELF,Affected actor or organization shaped its own route; no distinct provider response traced
+response_code,PROPOSAL,Proposed route; implementation remains open
+response_code,PROVIDER_OPTION,Provider presents an option
+response_code,JOINT_BUILD,Jointly developed route; coded as such in the reviewed record
+burden_side_recorded,Both sides,Specific obligations attach to both the beneficiary and the provider or partner. Obligations need not be equal.
+burden_side_recorded,Provider or partner only,Only providers or their partners bear documented pathway obligations. Several supplying actors can all be on this side.
+burden_side_recorded,Beneficiary only,Only the beneficiary bears documented pathway obligations. A self-directed entrepreneur may occupy this position.
+burden_side_recorded,Unestablished,No defensible side can be assigned from the account.
+prior_rq3_outcome_code,O,Offer or expected benefit
+prior_rq3_outcome_code,A,Access or participation
+prior_rq3_outcome_code,R,Specific consequence reported for beneficiary
+prior_rq3_outcome_code,M,Shortfall or trade-off
+prior_rq3_outcome_code,N,Outcome unspecified
+prior_rq3_outcome_code,X,Historical other code retained; consult local reviewed input
+prior_rq3_outcome_code,,No matched outcome code
+voice,self_report,Reported by the experiencer
+voice,relayed,Narrated by another actor
+voice,unclear,Voice attribution unresolved
+direction,emotion_to_target,Emotion narrated as influencing a target
+direction,target_to_emotion,Target narrated as influencing emotion
+direction,mutual,Mutual reported relationship
+direction,none,No relationship recorded
+direction,unclear,Direction unresolved
+support,explicit_attribution,Narrator explicitly links the elements
+support,sequence_only,Narrated temporal order only
+support,co_occurrence,Co-occurrence without attributed directional link
+support,unclear,Relationship warrant unclear
+case_outcome_status,Already coded,Same outcome already in the corpus
+case_outcome_status,Existing transcript detail,Additional specific detail within a known transcript
+case_outcome_status,Additional named-source evidence,Later named source attributed in the case document
+case_outcome_status,Case-only detail,Case account without independently examined named source
+case_outcome_status,Already coded outside public cohort,Recorded outside the included public cohort
+case_outcome_status,Beneficiary result open,Specific beneficiary result remains open
+relief_code,DELIVERED,"A concrete effect is reported for an identifiable party, including displaced work, a fee avoided, a burden shared or a documented access barrier overcome."
+relief_code,OPERATING,"A working arrangement changes a specific cost, work, time, exposure or access condition. Individual benefit is unverified."
+relief_code,SAFEGUARD,An implemented control limits a defined exposure. Avoided loss need not be observed.
+relief_code,OFFERED,"A specific avenue for relief is proposed, advised, promised or illustrated. Adoption is unverified."
+relief_code,NO_TRANSFER,Direct evidence shows that the focal burden or binding requirement persisted despite the route. No qualifying mitigation of that burden is documented.
+relief_code,INSUFFICIENT_EVIDENCE,Neither relief nor continued burden can be established for this route. Includes unresolved attribution and ambiguous residual burden.
+relief_dimension,Partial,"A defined share, group, time interval or task is relieved even though another burden remains."
+relief_dimension,Indirect,An intervening step removes a concrete requirement or barrier. General gains alone do not qualify.
+relief_dimension,Preventive,An exposure is addressed before harm. Proposed protection is OFFERED and implemented protection is SAFEGUARD.
+relief_dimension,Provider-side,The person or partner doing the work receives relief in that role. Preserve the separate Burden field.
+relief_dimension,Self-directed,The actor or venture uses its own action to mitigate a specific burden it carries.
+burden_application,Unit,"Identify the goal, focal beneficiary and route before assigning sides. For merged routes consider component evidence once relative to the retained objective."
+burden_application,Adversity,"A pre-existing hardship alone does not count. Identify cost, work, waiting, time or risk required to pursue this particular route."
+burden_application,Participation,"Include performed or explicitly expected contributions such as active practice. Passive eligibility, exposure or expected benefit alone is insufficient."
+burden_application,Actors,Assign obligations by function. Investors and developers can be on the same side. Do not transfer obligations from another route or the wider system.
+burden_application,Evidence,Only refers to documented responsibility. Silence does not prove absence of cost. Preserve contrary evidence and record disagreements.
+burden_application,Relief,Assess relief separately from burden. Do not infer a reduction from action alone. V13 retains the existing six relief definitions.

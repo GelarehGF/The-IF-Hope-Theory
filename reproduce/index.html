@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Whose Hope? | Reproduce the analysis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#163444;font:17px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:6vh 5%}header{border-top:5px solid #147369;padding-top:22px;letter-spacing:.11em;font-size:13px;font-weight:700}h1{font:normal clamp(42px,7vw,78px)/1 Georgia;margin:35px 0 16px}h2{font:normal 30px Georgia;margin:0 0 12px}p{max-width:730px}section{border:1px solid #cbd7d6;background:white;padding:24px;margin:24px 0;border-radius:10px}button,a{font:inherit;color:#056258}button{border:0;border-radius:6px;color:white;background:#08675e;font-weight:650;padding:13px 24px;cursor:pointer}button:disabled{opacity:.7}small,summary{display:block;font-size:15px;color:#455f6b;margin-top:16px}summary{cursor:pointer;text-decoration:underline}#state{font-weight:600}iframe{width:100%;height:82vh;border:1px solid #cbd7d6;background:white}#links a{margin-right:16px;display:inline-block;padding-block:7px;font-weight:bold}
+</style>
+<main><header>HOPE THEORY &nbsp; / &nbsp; REPRODUCIBLE RESEARCH</header>
+<h1>Whose Hope?</h1>
+<p>Rebuild the findings on entrepreneurial pathways under adversity from reviewed, coded records. The primary analysis covers 105 pathways across 57 interviews. The sensitivity analysis includes nine additional pathways.</p>
+<section><h2>Run the complete analysis</h2>
+<p>Calculate all three research questions, reproduce the tables and weighted network, and check Gwet’s AC1 against the original paired decisions.</p>
+<button id="start">Run analysis</button>
+<p id="state" aria-live="polite">Ready to verify 29 CSV outputs.</p>
+<div id="links" hidden><a id="archive" download="Hope-results.zip">Download results (.zip)</a><a id="report" download="Hope_Final_Findings.html">Save report</a><a id="figure" download="Network.svg">Save network</a></div>
+<small>Python runs in this tab. The first run downloads a browser runtime from jsDelivr. No sign-in, IDE, API key or transcript upload is required.</small>
+<details><summary>What is reproduced?</summary><p>Seven linked records are consolidated in the 576-unit input. The script checks their lineage, applies six adjudications, computes all comparisons and checks the final CSVs. Human interpretation, recipient grouping and upstream text retrieval are retained decisions. Raw interview material is excluded.</p><p>For offline use with Python 3.10 or later, run <code>python3 run.py</code> from the extracted folder. The script uses only the standard library.</p></details></section>
+<iframe title="Verified analysis report" sandbox hidden></iframe></main>
+<script>
+const embedded=null;
+const files=['run.py','checks.json','inputs/adjudication.csv','inputs/codebook.csv','inputs/conditions.csv','inputs/episodes.csv','inputs/historical.csv','inputs/lineage.csv','inputs/previous_conditions.csv','inputs/recipient_groups.csv','inputs/reviewed.csv','inputs/reviews.csv'];
+const $=s=>document.querySelector(s), statusBox=$('#state'), button=$('#start');
+const base="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/";
+let runtime;
+async function init(){
+ if(!window.loadPyodide) await new Promise((ok,fail)=>{const s=document.createElement('script');s.src=base+'pyodide.js';s.onload=ok;s.onerror=()=>fail(Error('Runtime download unavailable. Check your connection or use run.py.'));document.head.append(s)});
+ return await loadPyodide({indexURL:base});
+}
+button.onclick=async()=>{
+ button.disabled=true;statusBox.textContent='Loading Python and coded records…';
+ try{
+ const data=embedded||Object.fromEntries(await Promise.all(files.map(async name=>{const r=await fetch(name,{cache:'no-store'});if(!r.ok)throw Error('Could not load '+name);return [name,await r.text()]})));
+ runtime=runtime||await init();
+ const fs=runtime.FS;fs.mkdirTree('/hope/inputs');
+ for(const name of files)fs.writeFile('/hope/'+name,data[name],{encoding:'utf8'});
+ statusBox.textContent='Running the three analyses and checking every table…';
+ await new Promise(ok=>setTimeout(ok,40));
+ await runtime.runPythonAsync("import runpy\n_ = runpy.run_path('/hope/run.py',run_name='__main__')");
+ const results='/hope/results/';
+ for(const [id,path,type] of [['archive','/hope/Hope-results.zip','application/zip'],['report',results+'Hope_Final_Findings.html','text/html'],['figure',results+'Network.svg','image/svg+xml']]){
+ const a=$('#'+id);if(a.href)URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(new Blob([fs.readFile(path)],{type}));
+ }
+ $('iframe').srcdoc=fs.readFile(results+'Hope_Final_Findings.html',{encoding:'utf8'});$('iframe').hidden=false;$('#links').hidden=false;
+ statusBox.textContent='Verified all 29 CSV outputs. The complete report appears below.';button.textContent='Run again';
+ }catch(err){console.error(err);statusBox.textContent='Run incomplete. '+String(err.message||err).slice(0,200);runtime=null}
+ finally{button.disabled=false}
+};
+</script></html>

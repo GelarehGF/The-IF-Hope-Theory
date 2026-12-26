@@ -1,0 +1,115 @@
+ID,ep,purpose,role,burden,relief,act,out,agency,holder,emotion,voice
+H001,SRC155,X,own_both,Beneficiary only,NO_TRANSFER,F,M,No archived link,,N,
+H002,SRC155,X,own_both,Beneficiary only,NO_TRANSFER,F,M,No archived link,,N,
+H003,SRC155,B,own_both,Both sides,NO_TRANSFER,F,A,Limited,,U,self_report
+H012,SRC155,M,affected_both_relayed,Beneficiary only,NO_TRANSFER,R,A,No archived link,,N,
+H013,SRC155,M,separate_actors,Both sides,NO_TRANSFER,P,O,No archived link,,N,
+H027,SRC139,M,provider_both,Provider or partner only,OFFERED,P,O,Clear,P,N,
+H028,SRC139,M,shared_choice,Provider or partner only,OFFERED,R,A,Clear,P,N,
+H031,SRC114,X,provider_both,Both sides,NO_TRANSFER,P,R,No archived link,,N,
+H032,SRC114,X,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+H035,SRC082,B,unresolved,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+H036,SRC082,B,shared_choice,Provider or partner only,NO_TRANSFER,R,A,No archived link,,D,self_report
+H043,SRC071,X,own_both,Beneficiary only,NO_TRANSFER,C,M,No archived link,,N,
+H050,SRC111,B,provider_both,Provider or partner only,NO_TRANSFER,R,O,No archived link,,U,relayed
+H051,SRC111,B,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+H052,SRC111,B,shared_choice,Provider or partner only,NO_TRANSFER,R,A,No archived link,,U,relayed
+H053,SRC111,X,shared_choice,Both sides,DELIVERED,R,R,Clear,P,D,relayed
+H057,SRC153,B,own_both,Both sides,DELIVERED,F,R,Limited,,D,self_report
+H065,SRC113,M,provider_both,Provider or partner only,SAFEGUARD,P,O,No archived link,,N,
+H068,SRC089,M,provider_both,Provider or partner only,NO_TRANSFER,N,O,Clear,P,N,
+H069,SRC089,M,provider_both,Provider or partner only,OFFERED,N,O,Clear,P,N,
+H072,SRC097,B,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+H073,SRC097,M,own_both,Both sides,NO_TRANSFER,F,A,No archived link,,N,
+H074,SRC097,B,provider_both,Both sides,NO_TRANSFER,P,O,No archived link,,N,
+H075,SRC097,B,unresolved,Provider or partner only,NO_TRANSFER,P,M,No archived link,,N,
+H078,SRC092,M,own_both,Both sides,DELIVERED,F,R,No archived link,,N,
+H089,SRC027,X,own_both,Beneficiary only,NO_TRANSFER,C,M,No archived link,,N,
+H091,SRC027,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,Clear,P,N,
+H092,SRC027,M,own_both,Beneficiary only,NO_TRANSFER,C,M,No archived link,,L,self_report
+H096,SRC023,X,provider_both,Both sides,DELIVERED,P,O,No archived link,,B,relayed
+H098,SRC023,X,provider_both,Provider or partner only,OFFERED,N,O,No archived link,,N,
+H099,SRC050,X,provider_both,Provider or partner only,OFFERED,P,O,Clear,P,N,
+H100,SRC050,X,provider_both,Both sides,NO_TRANSFER,R,A,Clear,P,D,relayed
+H101,SRC050,X,provider_both,Provider or partner only,OPERATING,N,O,Clear,P,L,self_report
+H103,SRC050,B,own_both,Both sides,NO_TRANSFER,C,R,No archived link,,L,relayed
+H106,SRC022,B,provider_both,Provider or partner only,NO_TRANSFER,R,A,No archived link,,N,
+H118,SRC120,X,own_both,Both sides,DELIVERED,F,R,No archived link,,N,
+H119,SRC125,B,provider_both,Provider or partner only,NO_TRANSFER,P,O,Clear,P,N,
+H124,SRC083,M,own_both,Beneficiary only,NO_TRANSFER,C,M,No archived link,,N,
+H129,SRC062,M,own_both,Beneficiary only,NO_TRANSFER,F,R,No archived link,,N,
+H135,SRC154,X,shared_choice,Both sides,NO_TRANSFER,F,O,No archived link,,D,relayed
+H136,SRC154,X,shared_choice,Both sides,OFFERED,N,O,No archived link,,N,
+H137,SRC154,B,shared_choice,Beneficiary only,NO_TRANSFER,F,A,Limited,,B,self_report
+H142,SRC154,X,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+H146,SRC154,B,own_both,Beneficiary only,NO_TRANSFER,F,O,Clear,S,N,
+H148,SRC154,M,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,D,self_report
+H150,SRC154,B,unresolved,Both sides,NO_TRANSFER,F,O,No archived link,,N,
+F161,SRC008,M,own_both,Beneficiary only,NO_TRANSFER,F,A,Clear,S,N,
+F162,SRC008,M,own_both,Beneficiary only,NO_TRANSFER,F,A,Clear,S,N,
+F187,SRC012,M,own_both,Both sides,NO_TRANSFER,C,A,No archived link,,N,
+F189,SRC013,B,provider_both,Both sides,OPERATING,P,O,No archived link,,N,
+F197,SRC015,M,provider_both,Both sides,OFFERED,P,O,No archived link,,N,
+F198,SRC015,M,provider_both,Both sides,OFFERED,P,O,No archived link,,N,
+F201,SRC016,M,own_both,Beneficiary only,NO_TRANSFER,C,R,Clear,S,N,
+F202,SRC016,M,own_both,Both sides,NO_TRANSFER,C,R,Clear,S,N,
+F207,SRC017,M,own_both,Beneficiary only,NO_TRANSFER,F,M,Clear,S,L,self_report
+F213,SRC018,B,shared_choice,Both sides,DELIVERED,F,R,No archived link,,D,self_report
+F214,SRC018,X,provider_both,Both sides,NO_TRANSFER,P,O,No archived link,,N,
+F215,SRC018,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,D,relayed
+F216,SRC018,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+F223,SRC021,M,own_both,Beneficiary only,NO_TRANSFER,F,R,Clear,S,N,
+F224,SRC021,M,own_both,Beneficiary only,NO_TRANSFER,F,R,Clear,S,N,
+F225,SRC021,B,own_both,Both sides,NO_TRANSFER,F,R,No archived link,,N,
+F226,SRC021,X,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+F239,SRC026,B,provider_both,Both sides,NO_TRANSFER,P,O,No archived link,,N,
+F242,SRC026,B,provider_both,Both sides,NO_TRANSFER,R,A,No archived link,,N,
+F245,SRC029,X,own_both,Beneficiary only,NO_TRANSFER,F,R,No archived link,,L,relayed|self_report
+F246,SRC029,X,provider_both,Both sides,OPERATING,P,O,No archived link,,N,
+F247,SRC029,M,provider_both,Provider or partner only,SAFEGUARD,N,O,No archived link,,N,
+F248,SRC029,M,provider_both,Both sides,OPERATING,P,O,No archived link,,N,
+F272,SRC035,X,provider_both,Provider or partner only,OFFERED,N,O,No archived link,,N,
+F273,SRC035,X,provider_both,Both sides,OPERATING,P,O,No archived link,,N,
+F279,SRC036,M,provider_both,Provider or partner only,OFFERED,P,O,No archived link,,N,
+F287,SRC040,M,own_both,Beneficiary only,NO_TRANSFER,C,O,Clear,S,N,
+F288,SRC040,M,own_both,Both sides,DELIVERED,C,R,Clear,S,D,self_report
+F289,SRC040,M,provider_both,Provider or partner only,DELIVERED,R,A,No archived link,,N,
+F290,SRC040,M,unresolved,Provider or partner only,OPERATING,P,O,No archived link,,N,
+F291,SRC040,M,provider_both,Both sides,SAFEGUARD,P,O,No archived link,,N,
+F326,SRC047,B,provider_both,Both sides,OPERATING,N,O,No archived link,,N,
+F327,SRC047,M,provider_both,Both sides,OPERATING,P,O,No archived link,,L,self_report
+F342,SRC052,B,own_both,Beneficiary only,NO_TRANSFER,N,A,No archived link,,D,self_report
+F351,SRC055,B,own_both,Beneficiary only,NO_TRANSFER,F,M,No archived link,,N,
+F356,SRC057,X,provider_both,Provider or partner only,NO_TRANSFER,N,N,Clear,P,L,self_report
+F357,SRC057,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,Clear,P,N,
+F358,SRC057,B,own_both,Beneficiary only,NO_TRANSFER,F,O,Clear,P,L,self_report
+F364,SRC060,B,provider_both,Both sides,NO_TRANSFER,P,O,No archived link,,D,relayed
+F381,SRC068,X,own_both,Beneficiary only,NO_TRANSFER,F,M,No archived link,,N,
+F382,SRC068,X,provider_both,Provider or partner only,OPERATING,P,O,No archived link,,N,
+F383,SRC068,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+F416,SRC076,M,own_both,Both sides,DELIVERED,F,R,Clear,S,L,self_report
+F417,SRC077,B,affected_both_relayed,Provider or partner only,NO_TRANSFER,R,A,Clear,A,D,relayed
+F418,SRC077,B,unresolved,Beneficiary only,NO_TRANSFER,R,A,Clear,A,N,
+F419,SRC077,M,provider_both,Both sides,NO_TRANSFER,R,A,No archived link,,N,
+F452,SRC085,B,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+F453,SRC085,X,provider_both,Both sides,NO_TRANSFER,P,A,No archived link,,N,
+F468,SRC094,B,affected_both_relayed,Both sides,NO_TRANSFER,P,O,No archived link,,N,
+F469,SRC094,B,provider_both,Provider or partner only,NO_TRANSFER,N,A,No archived link,,N,
+F482,SRC104,B,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+F488,SRC105,M,own_both,Beneficiary only,NO_TRANSFER,F,R,No archived link,,N,
+F501,SRC115,M,own_both,Beneficiary only,NO_TRANSFER,F,R,No archived link,,N,
+F503,SRC116,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+F510,SRC119,X,provider_both,Provider or partner only,NO_TRANSFER,P,O,Clear,P,N,
+F511,SRC121,M,provider_both,Both sides,NO_TRANSFER,R,A,No archived link,,D,relayed
+F516,SRC123,X,unresolved,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+F518,SRC123,B,provider_both,Provider or partner only,DELIVERED,P,O,No archived link,,N,
+F520,SRC123,X,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+F523,SRC127,X,provider_both,Both sides,DELIVERED,R,A,No archived link,,N,
+F549,SRC138,M,own_both,Beneficiary only,NO_TRANSFER,F,A,Limited,,N,
+F552,SRC138,B,provider_both,Provider or partner only,NO_TRANSFER,P,O,No archived link,,N,
+F553,SRC138,B,provider_both,Provider or partner only,NO_TRANSFER,N,O,No archived link,,N,
+F554,SRC138,B,provider_both,Provider or partner only,OPERATING,P,O,No archived link,,N,
+F555,SRC138,B,provider_both,Both sides,NO_TRANSFER,P,O,No archived link,,N,
+F559,SRC142,M,affected_both_relayed,Both sides,OPERATING,R,A,No archived link,,N,
+F565,SRC149,X,unresolved,Both sides,OPERATING,P,O,No archived link,,N,
+F582,SRC156,M,own_both,Beneficiary only,NO_TRANSFER,F,R,No archived link,,N,
