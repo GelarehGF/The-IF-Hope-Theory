@@ -148,7 +148,7 @@
     },
     {
       "title": "Goals, Pathways, and Agency Across Actor Roles",
-      "note": "Note. Dark circles count pathways by role arrangement. Orange links identify whose determination was documented in 22 pathways. Read the orange counts separately. Four pathways with an unidentified chooser contribute to the central totals only.",
+      "note": "Note. Dark circles count pathways by role arrangement. Orange links identify whose determination was documented in 22 pathways. Read the orange counts separately. Four pathways lack a known chooser and are omitted from the dark counts. One of those four contributes to the affected actor’s agency count.",
       "sha256": "a1567206259f8cce0e0e2f39e7b0e8dc90dd2af73b65f0fa6508466b3a73aa3f",
       "weights": "0997c48700cfbbfe15aa97f8a0c5434f7a55ace41776b5f553c4ef6eba569e44"
     },
@@ -166,5 +166,5 @@
       "drawing": "6d5ddd26733192bdce3ec04b1adf6debd255a54bc8e3ca657475f63eeca84b84"
     }
   ],
-  "layout": "b0dad8487f124b9cc20292eb57ea131eb41caac67c84129f868edec0dfdbc1fb"
+  "layout": "d2e089ab8c534a305954137378edfa753e471102b43de00d5adea9f3c0583bbe"
 }
